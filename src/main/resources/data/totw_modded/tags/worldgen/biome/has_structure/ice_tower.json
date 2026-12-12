@@ -20,5 +20,11 @@
       "id": "#c:is_cold/overworld",
       "required": false
     }
+  ],
+  "remove": [
+    {
+      "id": "#c:is_ocean",
+      "required": false
+    }
   ]
 }
