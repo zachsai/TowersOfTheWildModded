@@ -19,17 +19,15 @@
         "derelict": {
             "trigger": "minecraft:location",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "minecraft:location": {
-                                "structures": "totw_modded:derelict"
-                            }
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "structures": "totw_modded:derelict"
                         }
                     }
-                ]
+                }
             }
         }
     },
