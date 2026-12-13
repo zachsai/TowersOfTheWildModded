@@ -5,13 +5,13 @@
 	"name": "Towers of the Wild Modded",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
-		"Me!"
+		"celsiusqc"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/zachsai/TowersOfTheWildModded",
+		"sources": "https://github.com/zachsai/TowersOfTheWildModded"
 	},
-	"license": "CC0-1.0",
+	"license": "All Rights Reserved",
 	"icon": "assets/totw_modded/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -19,9 +19,6 @@
 			"net.celsiusqc.totw_modded.TowersOfTheWildModded"
 		]
 	},
-	"mixins": [
-		"totw_modded.mixins.json"
-	],
 	"depends": {
 		"fabricloader": ">=0.15.11",
 		"minecraft": "~1.21",
