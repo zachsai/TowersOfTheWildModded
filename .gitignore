@@ -24,3 +24,11 @@ runs
 run-data
 
 repo
+
+build/
+.gradle/
+run/
+runs/
+.idea/
+.DS_Store
+out/
