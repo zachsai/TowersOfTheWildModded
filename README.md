@@ -3,13 +3,9 @@ Towers Of The Wild Modded implements towers based off of the original mod https:
 
 # <img alt="logo" src="https://i.imgur.com/3PX6O3p.png">
 
-Nether & End towers are forked from https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-additions.
+Nether & End towers (Basalt Crown Spire and Void Rib Obelisk) are original designs made for this mod.
 
-https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-additions has a custom license at the time of writing this stating:
-
-"This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA."
-
-Hence, credit has just now been attributed.
+Older versions used Nether & End towers forked from https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-additions (CC BY-NC-SA 4.0). Those builds are no longer included on this branch.
 
 Folder Structure is based off of https://www.curseforge.com/minecraft/texture-packs/towers-of-the-wild-reworked-datapack.
 
