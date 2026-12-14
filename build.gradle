@@ -18,6 +18,13 @@ base {
     archivesName = mod_id
 }
 
+// Forge fills the mods.toml version from the jar manifest (file.jarVersion), so write it there.
+jar {
+    manifest {
+        attributes 'Implementation-Version': mod_version
+    }
+}
+
 // Mojang ships Java 25 to end users in 26.1+, so your mod should target Java 25.
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
