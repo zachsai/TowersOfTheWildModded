@@ -6,10 +6,6 @@
     },
     {
       "id": "minecraft:end_midlands"
-    },
-    {
-      "id": "#c:is_end",
-      "required": false
     }
   ]
 }
