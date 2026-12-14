@@ -1,0 +1,4 @@
+name: totw_modded-forge-26.4-1.2.0.jar
+size: 273907 bytes
+sha256: 023ebbe2c90c81466a66c343e4662cde0250ea40275ba810120dcb8abeef7268
+built from: d0c52da16a4b8f3043a1e3ba26342df435100f34
