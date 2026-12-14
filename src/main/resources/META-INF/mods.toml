@@ -1,5 +1,3 @@
-# See https://docs.minecraftforge.net/en/1.21.x/gettingstarted/modfiles/#modstoml
-
 modLoader="javafml"
 loaderVersion="[67,)"
 license="All Rights Reserved"
