@@ -40,3 +40,25 @@ Zips contain the `world/` folder; `session.lock` excluded.
 - Game rules set: `minecraft:advance_time` = `false`, `minecraft:advance_weather` = `false` (`doDaylightCycle` rejected)
 - Game rule storage: **`data/minecraft/game_rules.dat`** (58 rules). level.dat has no `GameRules` tag.
 - Verified: `world_clocks.dat` overworld `total_ticks` = 1000; `weather.dat` `raining` = 0, `thundering` = 0; `world_gen_settings.dat` seed 12345; level.dat `difficulty_settings.difficulty` = `peaceful`, `GameType` 1.
+
+## 26.1-neoforge
+
+- Zip: `26.1-neoforge-world.zip`
+- Branch commit: `95ebe2e`
+- Java: 25 (Temurin 25.0.5.1), task `runServer` (NeoForge 26.1.0.19-beta, `--nogui`)
+- Minecraft version: **26.1** (level.dat `Data.Version.Name`)
+- level.dat `DataVersion`: **4786**
+- Game rules set: `minecraft:advance_time` = `false`, `minecraft:advance_weather` = `false` (`doDaylightCycle` rejected)
+- Game rule storage: **`data/minecraft/game_rules.dat`** (58 rules). level.dat has no `GameRules` tag.
+- Verified: `world_clocks.dat` overworld `total_ticks` = 1000; `weather.dat` `raining` = 0, `thundering` = 0; `world_gen_settings.dat` seed 12345; level.dat `difficulty_settings.difficulty` = `peaceful`, `GameType` 1.
+
+## Summary
+
+| Branch | MC version | DataVersion | Rules set (false) | Rule storage |
+|---|---|---|---|---|
+| 1.19.4-fabric | 1.19.4 | 3337 | `doDaylightCycle`, `doWeatherCycle` | level.dat `Data.GameRules` |
+| 26.2-fabric | 26.2 | 4903 | `minecraft:advance_time`, `minecraft:advance_weather` | `data/minecraft/game_rules.dat` |
+| 26.2-forge | 26.2 | 4903 | `minecraft:advance_time`, `minecraft:advance_weather` | `data/minecraft/game_rules.dat` |
+| 26.1-neoforge | 26.1 | 4786 | `minecraft:advance_time`, `minecraft:advance_weather` | `data/minecraft/game_rules.dat` |
+
+Note: no Maven host was blocked. `repo.maven.apache.org` intermittently returned HTTP 429 (Too Many Requests); builds succeeded after running them one at a time with Gradle's repository retry/backoff raised in the user-level `~/.gradle/gradle.properties` (no repo files changed).
