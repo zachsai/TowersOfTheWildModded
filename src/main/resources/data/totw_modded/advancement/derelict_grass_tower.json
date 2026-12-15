@@ -2,7 +2,7 @@
     "parent": "totw_modded:root",
     "display": {
         "icon": {
-            "item": "minecraft:mossy_cobblestone"
+            "id": "minecraft:mossy_cobblestone"
         },
         "title": {
             "translate": "A trip to the Countryside"
