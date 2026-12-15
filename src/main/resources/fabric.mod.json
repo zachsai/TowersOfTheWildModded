@@ -20,9 +20,6 @@
 		],
 		"client": [
 			"net.celsiusqc.totw_modded.TowersOfTheWildModdedClient"
-		],
-		"fabric-datagen": [
-			"net.celsiusqc.totw_modded.TowersOfTheWildModdedDataGenerator"
 		]
 	},
 	"depends": {
