@@ -17,7 +17,25 @@
       "id": "minecraft:ice_spikes"
     },
     {
-      "id": "#c:is_cold/overworld",
+      "id": "minecraft:taiga"
+    },
+    {
+      "id": "minecraft:old_growth_pine_taiga"
+    },
+    {
+      "id": "minecraft:grove"
+    },
+    {
+      "id": "minecraft:jagged_peaks"
+    },
+    {
+      "id": "minecraft:snowy_beach"
+    },
+    {
+      "id": "minecraft:frozen_river"
+    },
+    {
+      "id": "#c:is_snowy",
       "required": false
     }
   ]
