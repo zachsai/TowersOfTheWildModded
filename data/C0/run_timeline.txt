@@ -1,0 +1,12 @@
+2026-12-15T08:50:59Z started pid 1192 in <serverdir>
+startup seconds: 30
+measure exit 0
+2026-12-15T08:57:37Z finished
+2026-12-15T08:58:17Z started pid 1739 in <serverdir>
+startup seconds: 25
+measure exit 0
+2026-12-15T09:02:40Z finished
+2026-12-15T09:03:04Z started pid 2161 in <serverdir>
+startup seconds: 30
+measure exit 0
+2026-12-15T09:06:01Z finished

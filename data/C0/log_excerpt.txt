@@ -1,0 +1,4 @@
+# startup and Towers-related log lines (trimmed)
+[15Dec2026 09:03:06.510] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "totw_modded-neoforge-1.21-1.1.3.jar" [locator: {mods folder locator at <serverdir>/mods}, reader: mod manifest]
+		Towers of The Wild: Modded 1.1.3 (totw_modded)
+[15Dec2026 09:03:29.501] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (10.501s)! For help, type "help"

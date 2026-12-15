@@ -1,0 +1,101 @@
+combo,biome,result,origin_x,origin_z,x,y,z,distance,raw_reply
+C0,minecraft:plains,found,0,0,-192,64,160,249,"The nearest minecraft:plains is at [-192, 64, 160] (249 blocks away)
+"
+C0,minecraft:sunflower_plains,found,0,0,-1440,64,96,1443,"The nearest minecraft:sunflower_plains is at [-1440, 64, 96] (1443 blocks away)
+"
+C0,minecraft:snowy_plains,found,0,0,-3456,64,2624,4339,"The nearest minecraft:snowy_plains is at [-3456, 64, 2624] (4339 blocks away)
+"
+C0,minecraft:ice_spikes,found,0,0,-4192,64,2656,4962,"The nearest minecraft:ice_spikes is at [-4192, 64, 2656] (4962 blocks away)
+"
+C0,minecraft:desert,found,0,0,4160,64,-4224,5928,"The nearest minecraft:desert is at [4160, 64, -4224] (5928 blocks away)
+"
+C0,minecraft:swamp,found,0,0,-1856,64,1856,2624,"The nearest minecraft:swamp is at [-1856, 64, 1856] (2624 blocks away)
+"
+C0,minecraft:mangrove_swamp,found,0,0,224,64,1568,1583,"The nearest minecraft:mangrove_swamp is at [224, 64, 1568] (1583 blocks away)
+"
+C0,minecraft:forest,found,0,0,-128,64,96,160,"The nearest minecraft:forest is at [-128, 64, 96] (160 blocks away)
+"
+C0,minecraft:flower_forest,found,0,0,1376,64,-768,1575,"The nearest minecraft:flower_forest is at [1376, 64, -768] (1575 blocks away)
+"
+C0,minecraft:birch_forest,found,0,0,704,64,-672,973,"The nearest minecraft:birch_forest is at [704, 64, -672] (973 blocks away)
+"
+C0,minecraft:dark_forest,found,0,0,832,64,-800,1154,"The nearest minecraft:dark_forest is at [832, 64, -800] (1154 blocks away)
+"
+C0,minecraft:old_growth_birch_forest,found,0,0,928,64,-896,1289,"The nearest minecraft:old_growth_birch_forest is at [928, 64, -896] (1289 blocks away)
+"
+C0,minecraft:old_growth_pine_taiga,found,0,0,-3136,64,992,3289,"The nearest minecraft:old_growth_pine_taiga is at [-3136, 64, 992] (3289 blocks away)
+"
+C0,minecraft:old_growth_spruce_taiga,found,0,0,-4576,64,3744,5912,"The nearest minecraft:old_growth_spruce_taiga is at [-4576, 64, 3744] (5912 blocks away)
+"
+C0,minecraft:taiga,found,0,0,1280,64,-1472,1950,"The nearest minecraft:taiga is at [1280, 64, -1472] (1950 blocks away)
+"
+C0,minecraft:snowy_taiga,found,0,0,-3488,64,2112,4077,"The nearest minecraft:snowy_taiga is at [-3488, 64, 2112] (4077 blocks away)
+"
+C0,minecraft:savanna,found,0,0,-128,64,128,181,"The nearest minecraft:savanna is at [-128, 64, 128] (181 blocks away)
+"
+C0,minecraft:savanna_plateau,found,0,0,-992,64,640,1180,"The nearest minecraft:savanna_plateau is at [-992, 64, 640] (1180 blocks away)
+"
+C0,minecraft:windswept_hills,found,0,0,-1824,64,1632,2447,"The nearest minecraft:windswept_hills is at [-1824, 64, 1632] (2447 blocks away)
+"
+C0,minecraft:windswept_gravelly_hills,found,0,0,-3008,64,224,3016,"The nearest minecraft:windswept_gravelly_hills is at [-3008, 64, 224] (3016 blocks away)
+"
+C0,minecraft:windswept_forest,found,0,0,-2240,64,2240,3167,"The nearest minecraft:windswept_forest is at [-2240, 64, 2240] (3167 blocks away)
+"
+C0,minecraft:windswept_savanna,found,0,0,-1664,64,1824,2468,"The nearest minecraft:windswept_savanna is at [-1664, 64, 1824] (2468 blocks away)
+"
+C0,minecraft:jungle,found,0,0,320,64,-32,321,"The nearest minecraft:jungle is at [320, 64, -32] (321 blocks away)
+"
+C0,minecraft:sparse_jungle,found,0,0,128,64,128,181,"The nearest minecraft:sparse_jungle is at [128, 64, 128] (181 blocks away)
+"
+C0,minecraft:bamboo_jungle,found,0,0,224,64,160,275,"The nearest minecraft:bamboo_jungle is at [224, 64, 160] (275 blocks away)
+"
+C0,minecraft:badlands,found,0,0,4192,64,-4160,5905,"The nearest minecraft:badlands is at [4192, 64, -4160] (5905 blocks away)
+"
+C0,minecraft:eroded_badlands,found,0,0,4288,64,-4160,5974,"The nearest minecraft:eroded_badlands is at [4288, 64, -4160] (5974 blocks away)
+"
+C0,minecraft:wooded_badlands,found,0,0,4256,64,-4352,6087,"The nearest minecraft:wooded_badlands is at [4256, 64, -4352] (6087 blocks away)
+"
+C0,minecraft:meadow,found,0,0,896,128,-352,964,"The nearest minecraft:meadow is at [896, 128, -352] (964 blocks away)
+"
+C0,minecraft:cherry_grove,found,0,0,1216,128,-160,1228,"The nearest minecraft:cherry_grove is at [1216, 128, -160] (1228 blocks away)
+"
+C0,minecraft:grove,found,0,0,800,64,-416,901,"The nearest minecraft:grove is at [800, 64, -416] (901 blocks away)
+"
+C0,minecraft:snowy_slopes,found,0,0,-1184,64,576,1316,"The nearest minecraft:snowy_slopes is at [-1184, 64, 576] (1316 blocks away)
+"
+C0,minecraft:frozen_peaks,found,0,0,-1088,64,352,1143,"The nearest minecraft:frozen_peaks is at [-1088, 64, 352] (1143 blocks away)
+"
+C0,minecraft:jagged_peaks,found,0,0,-1216,128,-224,1238,"The nearest minecraft:jagged_peaks is at [-1216, 128, -224] (1238 blocks away)
+"
+C0,minecraft:stony_peaks,found,0,0,576,128,0,579,"The nearest minecraft:stony_peaks is at [576, 128, 0] (579 blocks away)
+"
+C0,minecraft:river,found,0,0,96,64,128,160,"The nearest minecraft:river is at [96, 64, 128] (160 blocks away)
+"
+C0,minecraft:frozen_river,found,0,0,-3456,64,2560,4300,"The nearest minecraft:frozen_river is at [-3456, 64, 2560] (4300 blocks away)
+"
+C0,minecraft:beach,found,0,0,-96,64,96,135,"The nearest minecraft:beach is at [-96, 64, 96] (135 blocks away)
+"
+C0,minecraft:snowy_beach,found,0,0,-3456,64,2176,4083,"The nearest minecraft:snowy_beach is at [-3456, 64, 2176] (4083 blocks away)
+"
+C0,minecraft:stony_shore,found,0,0,448,64,-64,452,"The nearest minecraft:stony_shore is at [448, 64, -64] (452 blocks away)
+"
+C0,minecraft:warm_ocean,found,0,0,4608,64,-1632,4888,"The nearest minecraft:warm_ocean is at [4608, 64, -1632] (4888 blocks away)
+"
+C0,minecraft:lukewarm_ocean,found,0,0,32,64,32,45,"The nearest minecraft:lukewarm_ocean is at [32, 64, 32] (45 blocks away)
+"
+C0,minecraft:deep_lukewarm_ocean,found,0,0,0,64,0,0,"The nearest minecraft:deep_lukewarm_ocean is at [0, 64, 0] (0 blocks away)
+"
+C0,minecraft:ocean,found,0,0,576,64,-576,814,"The nearest minecraft:ocean is at [576, 64, -576] (814 blocks away)
+"
+C0,minecraft:deep_ocean,found,0,0,480,64,-640,800,"The nearest minecraft:deep_ocean is at [480, 64, -640] (800 blocks away)
+"
+C0,minecraft:cold_ocean,found,0,0,1312,64,-1344,1878,"The nearest minecraft:cold_ocean is at [1312, 64, -1344] (1878 blocks away)
+"
+C0,minecraft:deep_cold_ocean,found,0,0,1344,64,-1312,1878,"The nearest minecraft:deep_cold_ocean is at [1344, 64, -1312] (1878 blocks away)
+"
+C0,minecraft:frozen_ocean,found,0,0,-3424,64,2464,4218,"The nearest minecraft:frozen_ocean is at [-3424, 64, 2464] (4218 blocks away)
+"
+C0,minecraft:deep_frozen_ocean,found,0,0,-3520,64,3712,5115,"The nearest minecraft:deep_frozen_ocean is at [-3520, 64, 3712] (5115 blocks away)
+"
+C0,minecraft:mushroom_fields,found,0,0,3200,64,-384,3222,"The nearest minecraft:mushroom_fields is at [3200, 64, -384] (3222 blocks away)
+"
