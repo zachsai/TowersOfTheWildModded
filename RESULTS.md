@@ -9,7 +9,7 @@ Each base branch got one fix branch (not merged, no PR). Each folder has the jar
 | 1.21-forge | B, C (End + oceans), D, F | fix/player-feedback-totw-1.21-forge | `06ff5dc8b706872422d0e7fa96afec0954a20315` | `totw_modded-forge-1.21-1.0.10.jar` | `24adc6efddd255c1fc99ef3146abda0f93e2355534c40518cdfb5a66d4ba5994` | pass | pass: B, C, D verified in dev server; F not applicable on MC 1.21 (see notes) |
 | 1.21-fabric | B, C (oceans), D, F | fix/player-feedback-totw-1.21-fabric | `1dcabd99963522016af98ffffcf642fc36a9de5a` | `totw_modded-fabric-1.21-1.0.11.jar` | `aa2602271c7349d3e66d252041f22d3393f6ea9bc37006891d22220c78c777be` | pass | pass: B, C, D verified; fabric:remove proven ignored, land-only list used; F not applicable on MC 1.21 |
 | 1.21-neoforge | B, D, F | fix/player-feedback-totw-1.21-neoforge | `c8d9edcefac1f85de103174d88114ae33b570c3f` | `totw_modded-neoforge-1.21-1.1.3.jar` | `64b22926eef5cd33f2310991a12bd16b8ea719e0d08d0a7e2789208c7d3ff957` | pass | pass: B, D verified; shipped C confirmed working; F not applicable on MC 1.21 |
-| 1.21.11-forge | C (oceans), D (verify), F | fix/player-feedback-totw-1.21.11-forge | not done yet | | | | |
+| 1.21.11-forge | C (oceans), D (verify), F | fix/player-feedback-totw-1.21.11-forge | `b7afaeae1cb15ffade78ca101fc407672afd3af1` | `totw_modded-forge-1.21.11-1.1.2.jar` | `90cbee72b16d6f03e811deebb79fd5c3ea94f3f7e6ea589849539ce8f6513fd2` | pass | pass: C, F verified in dev server (F before/after shown); D loads with zero errors (no change needed) |
 
 ## Findings for the team
 
@@ -20,7 +20,7 @@ Each base branch got one fix branch (not merged, no PR). Each folder has the jar
    logs an error. Those branches were not touched here (out of scope); they need the same land-only list
    used on 1.21-fabric. The Forge and NeoForge `"remove"` key does work (checked on Forge 1.21, Forge 1.21.11
    and NeoForge 1.21).
-2. **F (towers above 320) only applies from MC 1.21.2-era code on.** On MC 1.21 `dimension_padding` exists but
+2. **F (towers above 320) needs a newer MC than 1.21 (1.21.11 has the start check).** On MC 1.21 `dimension_padding` exists but
    never skips the start piece, so it was not added on the three 1.21 branches (details in 1.21-forge/notes.md).
    The 1.21 jars declare `minecraft [1.21,)`, and issue #36 was on MC 1.21.10. A padding on those jars would
    help players on newer MC; that is a team decision.
