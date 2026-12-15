@@ -29,3 +29,14 @@ Zips contain the `world/` folder; `session.lock` excluded.
 - Other state moved out of level.dat in this version: time in `data/minecraft/world_clocks.dat` (`minecraft:overworld.total_ticks` = 1000), weather in `data/minecraft/weather.dat` (`raining` = 0, `thundering` = 0), seed in `data/minecraft/world_gen_settings.dat` (12345). Difficulty in level.dat `Data.difficulty_settings` (`peaceful`), `GameType` 1 (creative).
 - Dimensions live under `dimensions/minecraft/<dim>/` (no `DIM-1`/`DIM1`). `time query daytime` is not valid on 26.2; `time set 1000` reports `Set minecraft:overworld to 1000 tick(s)`.
 - Zip is small because 26.x keeps no permanent spawn chunks; only the initial spawn area was generated.
+
+## 26.2-forge
+
+- Zip: `26.2-forge-world.zip`
+- Branch commit: `6c9ed07`
+- Java: 25 (Temurin 25.0.5.1), task `runServer` (Forge 26.2-65.1.0, ModLauncher target `forge_userdev_server`, `--nogui`)
+- Minecraft version: **26.2** (level.dat `Data.Version.Name`)
+- level.dat `DataVersion`: **4903**
+- Game rules set: `minecraft:advance_time` = `false`, `minecraft:advance_weather` = `false` (`doDaylightCycle` rejected)
+- Game rule storage: **`data/minecraft/game_rules.dat`** (58 rules). level.dat has no `GameRules` tag.
+- Verified: `world_clocks.dat` overworld `total_ticks` = 1000; `weather.dat` `raining` = 0, `thundering` = 0; `world_gen_settings.dat` seed 12345; level.dat `difficulty_settings.difficulty` = `peaceful`, `GameType` 1.
