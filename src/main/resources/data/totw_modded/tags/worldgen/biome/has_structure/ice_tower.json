@@ -6,6 +6,20 @@
         "minecraft:snowy_slopes",
         "minecraft:snowy_taiga",
         "minecraft:frozen_peaks",
-        "minecraft:ice_spikes"
+        "minecraft:ice_spikes",
+        { "id": "#forge:is_snowy", "required": false }
+    ],
+    "remove": [
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "minecraft:snowy_beach",
+        "minecraft:frozen_river",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:stony_shore",
+        "minecraft:grove",
+        "minecraft:jagged_peaks"
     ]
 }
