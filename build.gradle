@@ -25,8 +25,8 @@ jar {
     }
 }
 
-// Mojang ships Java 25 to end users in 26.1+, so your mod should target Java 25.
-java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+// Minecraft 1.21.11 runs on Java 21, so the mod must target Java 21.
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 // Include generated resources
 sourceSets.main.resources { srcDir 'src/generated/resources' }
@@ -89,7 +89,7 @@ tasks.register('publishCurseForge', net.darkhax.curseforgegradle.TaskPublishCurs
     mainFile.changelogType = 'markdown'
     mainFile.addModLoader('Forge')
     mainFile.addGameVersion(minecraft_version)
-    mainFile.addJavaVersion('Java 25')
+    mainFile.addJavaVersion('Java 21')
     // CurseForge requires an environment tag
     mainFile.addGameVersion('Client')
     mainFile.addGameVersion('Server')
