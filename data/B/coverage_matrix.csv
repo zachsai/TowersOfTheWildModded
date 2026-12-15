@@ -64,8 +64,7 @@ B,biomesoplenty:fir_clearing,1792,64,-864,yes,no,no,no,yes,no,no,no,no,yes,ok
 B,biomesoplenty:floodplain,160,64,128,no,no,no,no,no,yes,no,no,no,yes,ok
 B,biomesoplenty:forested_field,-3392,64,1248,no,no,no,no,no,no,no,no,no,NO TOWER,ok
 B,biomesoplenty:fungal_jungle,-1184,64,1344,no,no,no,no,no,yes,no,no,no,yes,ok
-B,biomesoplenty:glowing_grotto,160,64,128,no,no,no,no,no,yes,no,no,no,yes,"biome check failed: Test failed
-"
+B,biomesoplenty:glowing_grotto,164,0,128,no,no,no,no,no,no,no,no,no,NO TOWER,ok (row replaced by retest/RT_B)
 B,biomesoplenty:grassland,896,64,-864,no,no,no,no,no,no,no,no,no,NO TOWER,ok
 B,biomesoplenty:gravel_beach,1216,64,-1568,no,no,no,no,no,no,no,no,no,NO TOWER,ok
 B,biomesoplenty:highland,-1120,64,480,yes,no,no,yes,yes,no,no,no,no,yes,ok
@@ -80,8 +79,7 @@ B,biomesoplenty:marsh,-1854,64,1856,no,no,no,no,no,no,no,no,no,NO TOWER,ok
 B,biomesoplenty:mediterranean_forest,-96,64,192,yes,no,no,no,no,no,no,no,no,yes,ok
 B,biomesoplenty:moor,-3136,64,-2944,no,no,no,no,no,no,no,no,no,NO TOWER,ok
 B,biomesoplenty:muskeg,-3456,64,2144,no,no,no,no,no,no,no,no,no,NO TOWER,ok
-B,biomesoplenty:mystic_grove,1120,64,-1440,no,no,no,no,no,no,no,no,no,NO TOWER,"biome check failed: Test failed
-"
+B,biomesoplenty:mystic_grove,1108,64,-1444,yes,no,no,no,no,no,no,no,no,yes,ok (row replaced by retest/RT2_B)
 B,biomesoplenty:old_growth_dead_forest,-4768,64,-5344,yes,no,no,no,yes,no,no,no,no,yes,ok
 B,biomesoplenty:old_growth_woodland,-192,64,160,no,no,no,no,no,no,no,no,no,NO TOWER,ok
 B,biomesoplenty:ominous_woods,1440,64,-1408,yes,no,no,no,yes,no,no,no,no,yes,ok

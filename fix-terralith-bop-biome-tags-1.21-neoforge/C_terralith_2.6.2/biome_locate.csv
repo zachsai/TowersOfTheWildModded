@@ -1,0 +1,269 @@
+combo,biome,result,origin_x,origin_z,x,y,z,distance,raw_reply
+C,minecraft:plains,found,0,0,-800,64,-96,805,"The nearest minecraft:plains is at [-800, 64, -96] (805 blocks away)
+"
+C,minecraft:sunflower_plains,found,0,0,-1216,64,480,1307,"The nearest minecraft:sunflower_plains is at [-1216, 64, 480] (1307 blocks away)
+"
+C,minecraft:snowy_plains,found,0,0,-3488,64,2176,4111,"The nearest minecraft:snowy_plains is at [-3488, 64, 2176] (4111 blocks away)
+"
+C,minecraft:ice_spikes,found,0,0,-4352,64,1568,4625,"The nearest minecraft:ice_spikes is at [-4352, 64, 1568] (4625 blocks away)
+"
+C,minecraft:desert,found,0,0,4288,128,-3968,5842,"The nearest minecraft:desert is at [4288, 128, -3968] (5842 blocks away)
+"
+C,minecraft:swamp,found,0,0,1984,128,-1344,2397,"The nearest minecraft:swamp is at [1984, 128, -1344] (2397 blocks away)
+"
+C,minecraft:mangrove_swamp,found,0,0,-608,64,-2304,2382,"The nearest minecraft:mangrove_swamp is at [-608, 64, -2304] (2382 blocks away)
+"
+C,minecraft:forest,found,0,0,672,64,-544,864,"The nearest minecraft:forest is at [672, 64, -544] (864 blocks away)
+"
+C,minecraft:flower_forest,found,0,0,-1344,64,-1088,1729,"The nearest minecraft:flower_forest is at [-1344, 64, -1088] (1729 blocks away)
+"
+C,minecraft:birch_forest,found,0,0,736,64,-896,1159,"The nearest minecraft:birch_forest is at [736, 64, -896] (1159 blocks away)
+"
+C,minecraft:dark_forest,found,0,0,672,64,-1248,1417,"The nearest minecraft:dark_forest is at [672, 64, -1248] (1417 blocks away)
+"
+C,minecraft:old_growth_birch_forest,found,0,0,1024,64,-1024,1448,"The nearest minecraft:old_growth_birch_forest is at [1024, 64, -1024] (1448 blocks away)
+"
+C,minecraft:old_growth_pine_taiga,found,0,0,1216,64,-64,1217,"The nearest minecraft:old_growth_pine_taiga is at [1216, 64, -64] (1217 blocks away)
+"
+C,minecraft:old_growth_spruce_taiga,found,0,0,1856,64,-416,1902,"The nearest minecraft:old_growth_spruce_taiga is at [1856, 64, -416] (1902 blocks away)
+"
+C,minecraft:taiga,found,0,0,1344,64,-1440,1969,"The nearest minecraft:taiga is at [1344, 64, -1440] (1969 blocks away)
+"
+C,minecraft:snowy_taiga,found,0,0,-3520,64,2496,4315,"The nearest minecraft:snowy_taiga is at [-3520, 64, 2496] (4315 blocks away)
+"
+C,minecraft:savanna,found,0,0,-160,64,32,163,"The nearest minecraft:savanna is at [-160, 64, 32] (163 blocks away)
+"
+C,minecraft:savanna_plateau,found,0,0,-800,64,-544,967,"The nearest minecraft:savanna_plateau is at [-800, 64, -544] (967 blocks away)
+"
+C,minecraft:windswept_hills,found,0,0,-4064,64,2752,4908,"The nearest minecraft:windswept_hills is at [-4064, 64, 2752] (4908 blocks away)
+"
+C,minecraft:windswept_gravelly_hills,found,0,0,-4128,64,2688,4926,"The nearest minecraft:windswept_gravelly_hills is at [-4128, 64, 2688] (4926 blocks away)
+"
+C,minecraft:windswept_forest,found,0,0,2208,64,5088,5546,"The nearest minecraft:windswept_forest is at [2208, 64, 5088] (5546 blocks away)
+"
+C,minecraft:windswept_savanna,found,0,0,1728,64,2656,3168,"The nearest minecraft:windswept_savanna is at [1728, 64, 2656] (3168 blocks away)
+"
+C,minecraft:jungle,found,0,0,352,64,160,386,"The nearest minecraft:jungle is at [352, 64, 160] (386 blocks away)
+"
+C,minecraft:sparse_jungle,found,0,0,128,64,128,181,"The nearest minecraft:sparse_jungle is at [128, 64, 128] (181 blocks away)
+"
+C,minecraft:bamboo_jungle,found,0,0,480,64,288,559,"The nearest minecraft:bamboo_jungle is at [480, 64, 288] (559 blocks away)
+"
+C,minecraft:badlands,found,0,0,-576,64,2528,2592,"The nearest minecraft:badlands is at [-576, 64, 2528] (2592 blocks away)
+"
+C,minecraft:eroded_badlands,found,0,0,-544,64,2656,2711,"The nearest minecraft:eroded_badlands is at [-544, 64, 2656] (2711 blocks away)
+"
+C,minecraft:wooded_badlands,found,0,0,-1088,64,1632,1961,"The nearest minecraft:wooded_badlands is at [-1088, 64, 1632] (1961 blocks away)
+"
+C,minecraft:meadow,found,0,0,-1120,64,96,1124,"The nearest minecraft:meadow is at [-1120, 64, 96] (1124 blocks away)
+"
+C,minecraft:cherry_grove,found,0,0,-1120,128,160,1133,"The nearest minecraft:cherry_grove is at [-1120, 128, 160] (1133 blocks away)
+"
+C,minecraft:grove,found,0,0,-3168,128,-3200,4503,"The nearest minecraft:grove is at [-3168, 128, -3200] (4503 blocks away)
+"
+C,minecraft:snowy_slopes,found,0,0,-1248,128,544,1362,"The nearest minecraft:snowy_slopes is at [-1248, 128, 544] (1362 blocks away)
+"
+C,minecraft:frozen_peaks,found,0,0,-1152,128,320,1197,"The nearest minecraft:frozen_peaks is at [-1152, 128, 320] (1197 blocks away)
+"
+C,minecraft:jagged_peaks,found,0,0,-1696,128,832,1890,"The nearest minecraft:jagged_peaks is at [-1696, 128, 832] (1890 blocks away)
+"
+C,minecraft:stony_peaks,found,0,0,-1344,128,1216,1813,"The nearest minecraft:stony_peaks is at [-1344, 128, 1216] (1813 blocks away)
+"
+C,minecraft:river,found,0,0,96,64,128,160,"The nearest minecraft:river is at [96, 64, 128] (160 blocks away)
+"
+C,minecraft:frozen_river,found,0,0,-3456,64,2144,4067,"The nearest minecraft:frozen_river is at [-3456, 64, 2144] (4067 blocks away)
+"
+C,minecraft:beach,found,0,0,-96,64,96,135,"The nearest minecraft:beach is at [-96, 64, 96] (135 blocks away)
+"
+C,minecraft:snowy_beach,found,0,0,-3456,64,2208,4101,"The nearest minecraft:snowy_beach is at [-3456, 64, 2208] (4101 blocks away)
+"
+C,minecraft:stony_shore,found,0,0,-1600,64,1984,2548,"The nearest minecraft:stony_shore is at [-1600, 64, 1984] (2548 blocks away)
+"
+C,minecraft:warm_ocean,found,0,0,-128,64,1792,1796,"The nearest minecraft:warm_ocean is at [-128, 64, 1792] (1796 blocks away)
+"
+C,minecraft:lukewarm_ocean,found,0,0,32,64,32,45,"The nearest minecraft:lukewarm_ocean is at [32, 64, 32] (45 blocks away)
+"
+C,minecraft:deep_lukewarm_ocean,found,0,0,0,64,0,0,"The nearest minecraft:deep_lukewarm_ocean is at [0, 64, 0] (0 blocks away)
+"
+C,minecraft:ocean,found,0,0,576,64,-544,792,"The nearest minecraft:ocean is at [576, 64, -544] (792 blocks away)
+"
+C,minecraft:deep_ocean,found,0,0,480,64,-672,825,"The nearest minecraft:deep_ocean is at [480, 64, -672] (825 blocks away)
+"
+C,minecraft:cold_ocean,found,0,0,1344,64,-1344,1900,"The nearest minecraft:cold_ocean is at [1344, 64, -1344] (1900 blocks away)
+"
+C,minecraft:deep_cold_ocean,found,0,0,1344,64,-1280,1856,"The nearest minecraft:deep_cold_ocean is at [1344, 64, -1280] (1856 blocks away)
+"
+C,minecraft:frozen_ocean,found,0,0,-3392,64,2400,4155,"The nearest minecraft:frozen_ocean is at [-3392, 64, 2400] (4155 blocks away)
+"
+C,minecraft:deep_frozen_ocean,found,0,0,-3552,64,3744,5160,"The nearest minecraft:deep_frozen_ocean is at [-3552, 64, 3744] (5160 blocks away)
+"
+C,minecraft:mushroom_fields,found,0,0,224,64,-800,830,"The nearest minecraft:mushroom_fields is at [224, 64, -800] (830 blocks away)
+"
+C,terralith:alpha_islands,not found,,,,,,,"Could not find a biome of type ""terralith:alpha_islands"" within reasonable distance
+"
+C,terralith:alpha_islands_winter,not found,,,,,,,"Could not find a biome of type ""terralith:alpha_islands_winter"" within reasonable distance
+"
+C,terralith:alpine_grove,found,0,0,-3136,128,4640,5600,"The nearest terralith:alpine_grove is at [-3136, 128, 4640] (5600 blocks away)
+"
+C,terralith:alpine_highlands,found,0,0,-1312,128,64,1315,"The nearest terralith:alpine_highlands is at [-1312, 128, 64] (1315 blocks away)
+"
+C,terralith:amethyst_canyon,found,0,0,3968,128,-4192,5772,"The nearest terralith:amethyst_canyon is at [3968, 128, -4192] (5772 blocks away)
+"
+C,terralith:amethyst_rainforest,found,0,0,-2016,64,-2496,3208,"The nearest terralith:amethyst_rainforest is at [-2016, 64, -2496] (3208 blocks away)
+"
+C,terralith:ancient_sands,found,0,0,4960,64,-1440,5164,"The nearest terralith:ancient_sands is at [4960, 64, -1440] (5164 blocks away)
+"
+C,terralith:arid_highlands,found,0,0,-192,64,160,249,"The nearest terralith:arid_highlands is at [-192, 64, 160] (249 blocks away)
+"
+C,terralith:ashen_savanna,found,0,0,-1184,64,1984,2310,"The nearest terralith:ashen_savanna is at [-1184, 64, 1984] (2310 blocks away)
+"
+C,terralith:basalt_cliffs,found,0,0,-256,64,2976,2986,"The nearest terralith:basalt_cliffs is at [-256, 64, 2976] (2986 blocks away)
+"
+C,terralith:birch_taiga,found,0,0,-1120,128,480,1220,"The nearest terralith:birch_taiga is at [-1120, 128, 480] (1220 blocks away)
+"
+C,terralith:blooming_plateau,found,0,0,1824,64,2688,3248,"The nearest terralith:blooming_plateau is at [1824, 64, 2688] (3248 blocks away)
+"
+C,terralith:blooming_valley,found,0,0,1792,64,2624,3177,"The nearest terralith:blooming_valley is at [1792, 64, 2624] (3177 blocks away)
+"
+C,terralith:brushland,found,0,0,-128,64,128,181,"The nearest terralith:brushland is at [-128, 64, 128] (181 blocks away)
+"
+C,terralith:bryce_canyon,found,0,0,-4992,64,-2592,5624,"The nearest terralith:bryce_canyon is at [-4992, 64, -2592] (5624 blocks away)
+"
+C,terralith:caldera,found,0,0,-2144,128,3872,4426,"The nearest terralith:caldera is at [-2144, 128, 3872] (4426 blocks away)
+"
+C,terralith:cloud_forest,found,0,0,-5792,64,3424,6728,"The nearest terralith:cloud_forest is at [-5792, 64, 3424] (6728 blocks away)
+"
+C,terralith:cold_shrubland,found,0,0,-2560,64,192,2567,"The nearest terralith:cold_shrubland is at [-2560, 64, 192] (2567 blocks away)
+"
+C,terralith:deep_warm_ocean,found,0,0,4736,64,-2464,5338,"The nearest terralith:deep_warm_ocean is at [4736, 64, -2464] (5338 blocks away)
+"
+C,terralith:desert_canyon,found,0,0,4256,64,-4128,5929,"The nearest terralith:desert_canyon is at [4256, 64, -4128] (5929 blocks away)
+"
+C,terralith:desert_oasis,found,0,0,-4800,64,-2272,5310,"The nearest terralith:desert_oasis is at [-4800, 64, -2272] (5310 blocks away)
+"
+C,terralith:desert_spires,found,0,0,2528,64,-4768,5396,"The nearest terralith:desert_spires is at [2528, 64, -4768] (5396 blocks away)
+"
+C,terralith:emerald_peaks,found,0,0,4768,192,6144,7778,"The nearest terralith:emerald_peaks is at [4768, 192, 6144] (7778 blocks away)
+"
+C,terralith:forested_highlands,found,0,0,768,64,-320,832,"The nearest terralith:forested_highlands is at [768, 64, -320] (832 blocks away)
+"
+C,terralith:fractured_savanna,found,0,0,1888,64,-4384,4773,"The nearest terralith:fractured_savanna is at [1888, 64, -4384] (4773 blocks away)
+"
+C,terralith:frozen_cliffs,found,0,0,5152,128,6240,8092,"The nearest terralith:frozen_cliffs is at [5152, 128, 6240] (8092 blocks away)
+"
+C,terralith:glacial_chasm,found,0,0,-4224,64,2720,5024,"The nearest terralith:glacial_chasm is at [-4224, 64, 2720] (5024 blocks away)
+"
+C,terralith:granite_cliffs,found,0,0,-1312,64,2272,2623,"The nearest terralith:granite_cliffs is at [-1312, 64, 2272] (2623 blocks away)
+"
+C,terralith:gravel_beach,found,0,0,-704,64,256,749,"The nearest terralith:gravel_beach is at [-704, 64, 256] (749 blocks away)
+"
+C,terralith:gravel_desert,found,0,0,-3520,64,2112,4104,"The nearest terralith:gravel_desert is at [-3520, 64, 2112] (4104 blocks away)
+"
+C,terralith:haze_mountain,found,0,0,2432,64,-4224,4874,"The nearest terralith:haze_mountain is at [2432, 64, -4224] (4874 blocks away)
+"
+C,terralith:highlands,found,0,0,736,64,-672,996,"The nearest terralith:highlands is at [736, 64, -672] (996 blocks away)
+"
+C,terralith:hot_shrubland,found,0,0,-448,64,160,475,"The nearest terralith:hot_shrubland is at [-448, 64, 160] (475 blocks away)
+"
+C,terralith:ice_marsh,found,0,0,-3328,64,3808,5057,"The nearest terralith:ice_marsh is at [-3328, 64, 3808] (5057 blocks away)
+"
+C,terralith:jungle_mountains,found,0,0,1472,128,-4192,4443,"The nearest terralith:jungle_mountains is at [1472, 128, -4192] (4443 blocks away)
+"
+C,terralith:lavender_forest,found,0,0,-3808,64,3360,5078,"The nearest terralith:lavender_forest is at [-3808, 64, 3360] (5078 blocks away)
+"
+C,terralith:lavender_valley,found,0,0,1824,64,3424,3879,"The nearest terralith:lavender_valley is at [1824, 64, 3424] (3879 blocks away)
+"
+C,terralith:lush_desert,found,0,0,-4960,64,-2560,5581,"The nearest terralith:lush_desert is at [-4960, 64, -2560] (5581 blocks away)
+"
+C,terralith:lush_valley,found,0,0,-5312,64,1920,5648,"The nearest terralith:lush_valley is at [-5312, 64, 1920] (5648 blocks away)
+"
+C,terralith:mirage_isles,found,0,0,4576,64,4224,6227,"The nearest terralith:mirage_isles is at [4576, 64, 4224] (6227 blocks away)
+"
+C,terralith:moonlight_grove,found,0,0,-3936,64,3424,5216,"The nearest terralith:moonlight_grove is at [-3936, 64, 3424] (5216 blocks away)
+"
+C,terralith:moonlight_valley,found,0,0,-3168,64,128,3170,"The nearest terralith:moonlight_valley is at [-3168, 64, 128] (3170 blocks away)
+"
+C,terralith:orchid_swamp,found,0,0,-768,64,-2272,2398,"The nearest terralith:orchid_swamp is at [-768, 64, -2272] (2398 blocks away)
+"
+C,terralith:painted_mountains,found,4000,4000,-1696,192,9792,8124,"The nearest terralith:painted_mountains is at [-1696, 192, 9792] (8124 blocks away)
+"
+C,terralith:red_oasis,found,0,0,5312,64,-6336,8268,"The nearest terralith:red_oasis is at [5312, 64, -6336] (8268 blocks away)
+"
+C,terralith:rocky_jungle,found,0,0,800,64,256,839,"The nearest terralith:rocky_jungle is at [800, 64, 256] (839 blocks away)
+"
+C,terralith:rocky_mountains,found,0,0,-1088,128,416,1166,"The nearest terralith:rocky_mountains is at [-1088, 128, 416] (1166 blocks away)
+"
+C,terralith:rocky_shrubland,found,0,0,-4384,128,2592,5093,"The nearest terralith:rocky_shrubland is at [-4384, 128, 2592] (5093 blocks away)
+"
+C,terralith:sakura_grove,found,0,0,2304,64,-1856,2958,"The nearest terralith:sakura_grove is at [2304, 64, -1856] (2958 blocks away)
+"
+C,terralith:sakura_valley,found,0,0,4000,64,-4544,6053,"The nearest terralith:sakura_valley is at [4000, 64, -4544] (6053 blocks away)
+"
+C,terralith:sandstone_valley,found,0,0,4224,128,-4192,5951,"The nearest terralith:sandstone_valley is at [4224, 128, -4192] (5951 blocks away)
+"
+C,terralith:savanna_badlands,found,0,0,-448,64,2624,2661,"The nearest terralith:savanna_badlands is at [-448, 64, 2624] (2661 blocks away)
+"
+C,terralith:savanna_slopes,found,0,0,-1376,128,1024,1716,"The nearest terralith:savanna_slopes is at [-1376, 128, 1024] (1716 blocks away)
+"
+C,terralith:scarlet_mountains,found,0,0,-2912,128,4736,5559,"The nearest terralith:scarlet_mountains is at [-2912, 128, 4736] (5559 blocks away)
+"
+C,terralith:shield,found,0,0,1696,64,-800,1875,"The nearest terralith:shield is at [1696, 64, -800] (1875 blocks away)
+"
+C,terralith:shield_clearing,found,0,0,-3680,64,-4096,5506,"The nearest terralith:shield_clearing is at [-3680, 64, -4096] (5506 blocks away)
+"
+C,terralith:shrubland,found,0,0,416,64,160,445,"The nearest terralith:shrubland is at [416, 64, 160] (445 blocks away)
+"
+C,terralith:siberian_grove,found,0,0,5600,128,5632,7942,"The nearest terralith:siberian_grove is at [5600, 128, 5632] (7942 blocks away)
+"
+C,terralith:siberian_taiga,found,0,0,-3840,64,3776,5385,"The nearest terralith:siberian_taiga is at [-3840, 64, 3776] (5385 blocks away)
+"
+C,terralith:skylands_autumn,found,0,0,-608,64,-4352,4394,"The nearest terralith:skylands_autumn is at [-608, 64, -4352] (4394 blocks away)
+"
+C,terralith:skylands_spring,found,0,0,-2144,64,-1984,2921,"The nearest terralith:skylands_spring is at [-2144, 64, -1984] (2921 blocks away)
+"
+C,terralith:skylands_summer,found,0,0,-608,64,544,815,"The nearest terralith:skylands_summer is at [-608, 64, 544] (815 blocks away)
+"
+C,terralith:skylands_winter,found,0,0,-800,64,5664,5720,"The nearest terralith:skylands_winter is at [-800, 64, 5664] (5720 blocks away)
+"
+C,terralith:snowy_badlands,found,4000,4000,7424,64,1664,4144,"The nearest terralith:snowy_badlands is at [7424, 64, 1664] (4144 blocks away)
+"
+C,terralith:snowy_cherry_grove,found,0,0,-3264,128,4992,5964,"The nearest terralith:snowy_cherry_grove is at [-3264, 128, 4992] (5964 blocks away)
+"
+C,terralith:snowy_maple_forest,found,0,0,-1984,64,-96,1986,"The nearest terralith:snowy_maple_forest is at [-1984, 64, -96] (1986 blocks away)
+"
+C,terralith:snowy_shield,found,0,0,-2048,128,-96,2051,"The nearest terralith:snowy_shield is at [-2048, 128, -96] (2051 blocks away)
+"
+C,terralith:steppe,found,0,0,1696,64,-896,1918,"The nearest terralith:steppe is at [1696, 64, -896] (1918 blocks away)
+"
+C,terralith:stony_spires,found,0,0,-5184,64,2656,5824,"The nearest terralith:stony_spires is at [-5184, 64, 2656] (5824 blocks away)
+"
+C,terralith:temperate_highlands,found,0,0,800,64,96,805,"The nearest terralith:temperate_highlands is at [800, 64, 96] (805 blocks away)
+"
+C,terralith:tropical_jungle,found,0,0,-1024,64,1024,1448,"The nearest terralith:tropical_jungle is at [-1024, 64, 1024] (1448 blocks away)
+"
+C,terralith:valley_clearing,found,0,0,-1344,64,736,1532,"The nearest terralith:valley_clearing is at [-1344, 64, 736] (1532 blocks away)
+"
+C,terralith:volcanic_crater,found,0,0,-288,64,2912,2926,"The nearest terralith:volcanic_crater is at [-288, 64, 2912] (2926 blocks away)
+"
+C,terralith:volcanic_peaks,found,0,0,-704,128,2496,2594,"The nearest terralith:volcanic_peaks is at [-704, 128, 2496] (2594 blocks away)
+"
+C,terralith:warm_river,found,0,0,4256,64,-4096,5906,"The nearest terralith:warm_river is at [4256, 64, -4096] (5906 blocks away)
+"
+C,terralith:warped_mesa,found,4000,4000,-1248,64,8192,6716,"The nearest terralith:warped_mesa is at [-1248, 64, 8192] (6716 blocks away)
+"
+C,terralith:white_cliffs,found,0,0,-2080,128,4448,4910,"The nearest terralith:white_cliffs is at [-2080, 128, 4448] (4910 blocks away)
+"
+C,terralith:white_mesa,found,0,0,1984,128,-4288,4725,"The nearest terralith:white_mesa is at [1984, 128, -4288] (4725 blocks away)
+"
+C,terralith:windswept_spires,found,0,0,-5120,64,2688,5782,"The nearest terralith:windswept_spires is at [-5120, 64, 2688] (5782 blocks away)
+"
+C,terralith:wintry_forest,found,4000,4000,6688,64,1408,3734,"The nearest terralith:wintry_forest is at [6688, 64, 1408] (3734 blocks away)
+"
+C,terralith:wintry_lowlands,found,0,0,-4768,64,-5408,7209,"The nearest terralith:wintry_lowlands is at [-4768, 64, -5408] (7209 blocks away)
+"
+C,terralith:yellowstone,found,0,0,1568,64,-1504,2172,"The nearest terralith:yellowstone is at [1568, 64, -1504] (2172 blocks away)
+"
+C,terralith:yosemite_cliffs,found,0,0,-6048,192,-4384,7470,"The nearest terralith:yosemite_cliffs is at [-6048, 192, -4384] (7470 blocks away)
+"
+C,terralith:yosemite_lowlands,found,0,0,-6112,128,-4256,7448,"The nearest terralith:yosemite_lowlands is at [-6112, 128, -4256] (7448 blocks away)
+"

@@ -1,0 +1,3 @@
+d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546  Terralith_1.21.1_v2.6.2_Neoforge.jar
+e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca  lithostitched-1.8.1-neoforge-21.1.jar
+35cbdd04d6decac5e4b2ff27d7cb2b49a8092b730518b83c98dd8354819ae777  totw_modded-neoforge-1.21-1.1.4.jar

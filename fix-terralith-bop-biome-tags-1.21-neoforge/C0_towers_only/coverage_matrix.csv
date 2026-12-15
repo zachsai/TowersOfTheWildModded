@@ -1,0 +1,51 @@
+combo,biome,x,y,z,regular_tower,desert_tower,ice_tower,derelict_tower,derelict_grass_tower,jungle_tower,badlands_tower,ocean_tower,ocean_warm_tower,any_tower,position_sanity
+FIX121_C0,minecraft:plains,-192,64,160,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:sunflower_plains,-1440,64,96,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:snowy_plains,-3456,64,2624,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX121_C0,minecraft:ice_spikes,-4192,64,2656,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX121_C0,minecraft:desert,4160,64,-4224,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX121_C0,minecraft:swamp,-1854,64,1856,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:mangrove_swamp,224,64,1568,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:forest,-128,64,96,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:flower_forest,1376,64,-768,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX121_C0,minecraft:birch_forest,704,64,-672,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX121_C0,minecraft:dark_forest,832,64,-800,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX121_C0,minecraft:old_growth_birch_forest,928,64,-896,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX121_C0,minecraft:old_growth_pine_taiga,-3136,64,992,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:old_growth_spruce_taiga,-4576,64,3744,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:taiga,1280,64,-1472,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:snowy_taiga,-3488,64,2112,yes,no,yes,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:savanna,-130,64,128,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:savanna_plateau,-990,64,640,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:windswept_hills,-1824,64,1632,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:windswept_gravelly_hills,-3008,64,224,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:windswept_forest,-2240,64,2240,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:windswept_savanna,-1664,64,1824,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:jungle,320,64,-32,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX121_C0,minecraft:sparse_jungle,126,64,128,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX121_C0,minecraft:bamboo_jungle,224,64,160,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX121_C0,minecraft:badlands,4192,64,-4160,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX121_C0,minecraft:eroded_badlands,4288,64,-4160,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX121_C0,minecraft:wooded_badlands,4256,64,-4352,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX121_C0,minecraft:meadow,896,128,-352,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:cherry_grove,1216,128,-160,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:grove,800,64,-416,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:snowy_slopes,-1184,64,576,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:frozen_peaks,-1088,64,352,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:jagged_peaks,-1216,128,-224,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:stony_peaks,576,128,0,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX121_C0,minecraft:river,98,64,128,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:frozen_river,-3456,64,2560,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:beach,-96,64,96,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:snowy_beach,-3456,64,2176,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:stony_shore,450,64,-64,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:warm_ocean,4608,64,-1632,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:lukewarm_ocean,32,64,32,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:deep_lukewarm_ocean,0,64,0,no,no,no,no,no,no,no,yes,yes,yes,ok
+FIX121_C0,minecraft:ocean,576,64,-576,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:deep_ocean,480,64,-640,no,no,no,no,no,no,no,yes,no,yes,ok
+FIX121_C0,minecraft:cold_ocean,1314,64,-1344,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:deep_cold_ocean,1344,64,-1312,no,no,no,no,no,no,no,yes,no,yes,ok
+FIX121_C0,minecraft:frozen_ocean,-3424,64,2464,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX121_C0,minecraft:deep_frozen_ocean,-3520,64,3712,no,no,no,no,no,no,no,yes,no,yes,ok
+FIX121_C0,minecraft:mushroom_fields,3200,64,-384,no,no,no,no,no,no,no,no,no,NO TOWER,ok

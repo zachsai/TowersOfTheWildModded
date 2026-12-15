@@ -1,0 +1,4 @@
+2026-12-15T10:32:13Z started pid 10913 in <serverdir>
+startup seconds: 30
+measure exit 0
+2026-12-15T10:32:53Z finished
