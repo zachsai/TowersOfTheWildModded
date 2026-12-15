@@ -2,7 +2,7 @@
     "parent": "totw_modded:root",
     "display": {
         "icon": {
-            "item": "minecraft:vine"
+            "id": "minecraft:vine"
         },
         "title": {
             "translate": "BANANAS?"
