@@ -64,7 +64,8 @@ Result log excerpt:
   snowy_slopes, frozen_peaks.
 - `fabric:remove` probe still contains cold_ocean, deep_cold_ocean, deep_frozen_ocean, frozen_ocean, so the
   key is silently ignored on Fabric 1.21. The string `fabric:remove` does not appear in any Fabric API 0.100.6
-  module jar either.
+  module jar either. (Newer Fabric API for 26.x does have it, in its Tag API v1 module, so the shipped
+  26.3/26.4 Fabric fix uses a real key there; it just cannot be used on 1.21.)
 - B: 10000 rolls, every enchantment is in `#minecraft:on_random_loot`; no soul_speed, swift_sneak, wind_burst.
 - D: all 6 advancements load. /locate works for regular, ice, derelict_grass, jungle.
 
