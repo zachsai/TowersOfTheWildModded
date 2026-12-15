@@ -5,7 +5,7 @@ Each base branch got one fix branch (not merged, no PR). Each folder has the jar
 | Base branch | Fixes | Fix branch | Fix head sha | Jar | sha256 | Build | Test |
 |---|---|---|---|---|---|---|---|
 | 1.20.1-forge | A, D | fix/player-feedback-totw-1.20.1-forge | not done yet | | | | |
-| 1.20.1-fabric | A, D, E | fix/player-feedback-totw-1.20.1-fabric | not done yet | | | | |
+| 1.20.1-fabric | A, D, E | fix/player-feedback-totw-1.20.1-fabric | `8be58964cd5a86dc754f00d7bd3d7475eda2ef7a` | `totw_modded-fabric-1.20.1-1.0.7.jar` | `82ff1df3e6495d96d2042557a5740b6ec3d20ecfce424feb9d96c54e4c61ad72` | pass | pass: A, D, E verified with before/after dev runs (errors gone, 6 advancements load, datagen no longer crashes) |
 | 1.21-forge | B, C (End + oceans), D, F | fix/player-feedback-totw-1.21-forge | `06ff5dc8b706872422d0e7fa96afec0954a20315` | `totw_modded-forge-1.21-1.0.10.jar` | `24adc6efddd255c1fc99ef3146abda0f93e2355534c40518cdfb5a66d4ba5994` | pass | pass: B, C, D verified in dev server; F not applicable on MC 1.21 (see notes) |
 | 1.21-fabric | B, C (oceans), D, F | fix/player-feedback-totw-1.21-fabric | `1dcabd99963522016af98ffffcf642fc36a9de5a` | `totw_modded-fabric-1.21-1.0.11.jar` | `aa2602271c7349d3e66d252041f22d3393f6ea9bc37006891d22220c78c777be` | pass | pass: B, C, D verified; fabric:remove proven ignored, land-only list used; F not applicable on MC 1.21 |
 | 1.21-neoforge | B, D, F | fix/player-feedback-totw-1.21-neoforge | `c8d9edcefac1f85de103174d88114ae33b570c3f` | `totw_modded-neoforge-1.21-1.1.3.jar` | `64b22926eef5cd33f2310991a12bd16b8ea719e0d08d0a7e2789208c7d3ff957` | pass | pass: B, D verified; shipped C confirmed working; F not applicable on MC 1.21 |

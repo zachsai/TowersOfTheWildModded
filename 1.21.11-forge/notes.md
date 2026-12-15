@@ -130,7 +130,7 @@ surface height (a flat world cannot go above y 256, so the height is forced in t
   build limit. With the fix, at surface 290 and above the tower is skipped (no tower). Below that nothing
   changes except that a top is dropped 1 block earlier (surface 263 instead of 264).
 - Towers still generate normally: /locate structure finds regular, ice, derelict_grass and jungle.
-- C: ice tower tag has 17 biomes, no ocean and no End biome; contains snowy_plains, ice_spikes, snowy_taiga,
+- C: ice tower tag has 16 biomes, no ocean and no End biome; contains snowy_plains, ice_spikes, snowy_taiga,
   snowy_slopes, frozen_peaks.
 - D: all 6 advancements load; no advancement errors in the log.
 - Loot (already correct here): 10000 rolls, every enchantment in `#minecraft:on_random_loot`.
