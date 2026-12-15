@@ -1,0 +1,2 @@
+f4eb513ceb18ea37d28bbac63b63a8e0615df9baa9da5bead4fabbf5b056fa46  Terralith_1.20_v2.5.1.jar
+795eea13b5c2c202ab4f367cfa5aef7fe365135e42c447322d11c5acac66570b  totw_modded-forge-1.20.1-1.0.8.jar

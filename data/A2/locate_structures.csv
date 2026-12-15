@@ -1,0 +1,163 @@
+combo,structure,origin_x,origin_z,x,z,distance,raw_reply
+A2,regular,-4000,-4000,-4800,-4272,844,"The nearest totw_modded:regular is at [-4800, ~, -4272] (844 blocks away)
+"
+A2,regular,0,-4000,0,-3424,576,"The nearest totw_modded:regular is at [0, ~, -3424] (576 blocks away)
+"
+A2,regular,4000,-4000,3808,-4816,838,"The nearest totw_modded:regular is at [3808, ~, -4816] (838 blocks away)
+"
+A2,regular,-4000,0,-4864,-688,1104,"The nearest totw_modded:regular is at [-4864, ~, -688] (1104 blocks away)
+"
+A2,regular,0,0,816,64,818,"The nearest totw_modded:regular is at [816, ~, 64] (818 blocks away)
+"
+A2,regular,4000,0,2288,-1248,2118,"The nearest totw_modded:regular is at [2288, ~, -1248] (2118 blocks away)
+"
+A2,regular,-4000,4000,-4304,3792,368,"The nearest totw_modded:regular is at [-4304, ~, 3792] (368 blocks away)
+"
+A2,regular,0,4000,896,2912,1409,"The nearest totw_modded:regular is at [896, ~, 2912] (1409 blocks away)
+"
+A2,regular,4000,4000,3664,3136,927,"The nearest totw_modded:regular is at [3664, ~, 3136] (927 blocks away)
+"
+A2,desert,-4000,-4000,-4768,-2144,2008,"The nearest totw_modded:desert is at [-4768, ~, -2144] (2008 blocks away)
+"
+A2,desert,0,-4000,2336,-8624,5180,"The nearest totw_modded:desert is at [2336, ~, -8624] (5180 blocks away)
+"
+A2,desert,4000,-4000,5040,-4880,1362,"The nearest totw_modded:desert is at [5040, ~, -4880] (1362 blocks away)
+"
+A2,desert,-4000,0,-4768,-2144,2277,"The nearest totw_modded:desert is at [-4768, ~, -2144] (2277 blocks away)
+"
+A2,desert,0,0,-4768,-2144,5227,"The nearest totw_modded:desert is at [-4768, ~, -2144] (5227 blocks away)
+"
+A2,desert,4000,0,5952,-1328,2360,"The nearest totw_modded:desert is at [5952, ~, -1328] (2360 blocks away)
+"
+A2,desert,-4000,4000,-7856,5936,4314,"The nearest totw_modded:desert is at [-7856, ~, 5936] (4314 blocks away)
+"
+A2,desert,0,4000,-4192,8016,5805,"The nearest totw_modded:desert is at [-4192, ~, 8016] (5805 blocks away)
+"
+A2,desert,4000,4000,5952,-1328,5674,"The nearest totw_modded:desert is at [5952, ~, -1328] (5674 blocks away)
+"
+A2,ice,-4000,-4000,-5600,-6256,2765,"The nearest totw_modded:ice is at [-5600, ~, -6256] (2765 blocks away)
+"
+A2,ice,0,-4000,-5600,-6256,6037,"The nearest totw_modded:ice is at [-5600, ~, -6256] (6037 blocks away)
+"
+A2,ice,4000,-4000,8672,-9104,6919,"The nearest totw_modded:ice is at [8672, ~, -9104] (6919 blocks away)
+"
+A2,ice,-4000,0,-9120,176,5123,"The nearest totw_modded:ice is at [-9120, ~, 176] (5123 blocks away)
+"
+A2,ice,0,0,-5600,-6256,8396,"The nearest totw_modded:ice is at [-5600, ~, -6256] (8396 blocks away)
+"
+A2,ice,4000,0,7408,1504,3725,"The nearest totw_modded:ice is at [7408, ~, 1504] (3725 blocks away)
+"
+A2,ice,-4000,4000,-9120,176,6390,"The nearest totw_modded:ice is at [-9120, ~, 176] (6390 blocks away)
+"
+A2,ice,0,4000,3152,7440,4665,"The nearest totw_modded:ice is at [3152, ~, 7440] (4665 blocks away)
+"
+A2,ice,4000,4000,3152,7440,3542,"The nearest totw_modded:ice is at [3152, ~, 7440] (3542 blocks away)
+"
+A2,derelict,-4000,-4000,1456,-4880,5526,"The nearest totw_modded:derelict is at [1456, ~, -4880] (5526 blocks away)
+"
+A2,derelict,0,-4000,1456,-4880,1701,"The nearest totw_modded:derelict is at [1456, ~, -4880] (1701 blocks away)
+"
+A2,derelict,4000,-4000,1456,-4880,2691,"The nearest totw_modded:derelict is at [1456, ~, -4880] (2691 blocks away)
+"
+A2,derelict,-4000,0,-5648,2208,2755,"The nearest totw_modded:derelict is at [-5648, ~, 2208] (2755 blocks away)
+"
+A2,derelict,0,0,-432,2944,2975,"The nearest totw_modded:derelict is at [-432, ~, 2944] (2975 blocks away)
+"
+A2,derelict,4000,0,-432,2944,5320,"The nearest totw_modded:derelict is at [-432, ~, 2944] (5320 blocks away)
+"
+A2,derelict,-4000,4000,-5648,2208,2434,"The nearest totw_modded:derelict is at [-5648, ~, 2208] (2434 blocks away)
+"
+A2,derelict,0,4000,-432,2944,1140,"The nearest totw_modded:derelict is at [-432, ~, 2944] (1140 blocks away)
+"
+A2,derelict,4000,4000,-432,2944,4556,"The nearest totw_modded:derelict is at [-432, ~, 2944] (4556 blocks away)
+"
+A2,derelict_grass,-4000,-4000,-5024,-4848,1329,"The nearest totw_modded:derelict_grass is at [-5024, ~, -4848] (1329 blocks away)
+"
+A2,derelict_grass,0,-4000,-640,-3328,928,"The nearest totw_modded:derelict_grass is at [-640, ~, -3328] (928 blocks away)
+"
+A2,derelict_grass,4000,-4000,1648,-3568,2391,"The nearest totw_modded:derelict_grass is at [1648, ~, -3568] (2391 blocks away)
+"
+A2,derelict_grass,-4000,0,-5504,-1264,1964,"The nearest totw_modded:derelict_grass is at [-5504, ~, -1264] (1964 blocks away)
+"
+A2,derelict_grass,0,0,-704,-592,919,"The nearest totw_modded:derelict_grass is at [-704, ~, -592] (919 blocks away)
+"
+A2,derelict_grass,4000,0,3616,288,480,"The nearest totw_modded:derelict_grass is at [3616, ~, 288] (480 blocks away)
+"
+A2,derelict_grass,-4000,4000,-4768,3888,776,"The nearest totw_modded:derelict_grass is at [-4768, ~, 3888] (776 blocks away)
+"
+A2,derelict_grass,0,4000,256,3008,1024,"The nearest totw_modded:derelict_grass is at [256, ~, 3008] (1024 blocks away)
+"
+A2,derelict_grass,4000,4000,4592,3648,688,"The nearest totw_modded:derelict_grass is at [4592, ~, 3648] (688 blocks away)
+"
+A2,jungle,-4000,-4000,-5584,-3360,1708,"The nearest totw_modded:jungle is at [-5584, ~, -3360] (1708 blocks away)
+"
+A2,jungle,0,-4000,-1168,-4176,1181,"The nearest totw_modded:jungle is at [-1168, ~, -4176] (1181 blocks away)
+"
+A2,jungle,4000,-4000,3840,-4112,195,"The nearest totw_modded:jungle is at [3840, ~, -4112] (195 blocks away)
+"
+A2,jungle,-4000,0,-5664,-448,1723,"The nearest totw_modded:jungle is at [-5664, ~, -448] (1723 blocks away)
+"
+A2,jungle,0,0,-2832,-2704,3915,"The nearest totw_modded:jungle is at [-2832, ~, -2704] (3915 blocks away)
+"
+A2,jungle,4000,0,-544,3808,5928,"The nearest totw_modded:jungle is at [-544, ~, 3808] (5928 blocks away)
+"
+A2,jungle,-4000,4000,-1248,3712,2767,"The nearest totw_modded:jungle is at [-1248, ~, 3712] (2767 blocks away)
+"
+A2,jungle,0,4000,-544,3808,576,"The nearest totw_modded:jungle is at [-544, ~, 3808] (576 blocks away)
+"
+A2,jungle,4000,4000,-544,3808,4548,"The nearest totw_modded:jungle is at [-544, ~, 3808] (4548 blocks away)
+"
+A2,badlands,-4000,-4000,800,-4960,4895,"The nearest totw_modded:badlands is at [800, ~, -4960] (4895 blocks away)
+"
+A2,badlands,0,-4000,800,-4960,1249,"The nearest totw_modded:badlands is at [800, ~, -4960] (1249 blocks away)
+"
+A2,badlands,4000,-4000,3136,-4752,1145,"The nearest totw_modded:badlands is at [3136, ~, -4752] (1145 blocks away)
+"
+A2,badlands,-4000,0,800,-4960,6902,"The nearest totw_modded:badlands is at [800, ~, -4960] (6902 blocks away)
+"
+A2,badlands,0,0,1024,-4288,4408,"The nearest totw_modded:badlands is at [1024, ~, -4288] (4408 blocks away)
+"
+A2,badlands,4000,0,1024,-4288,5219,"The nearest totw_modded:badlands is at [1024, ~, -4288] (5219 blocks away)
+"
+A2,badlands,-4000,4000,-7728,6752,4633,"The nearest totw_modded:badlands is at [-7728, ~, 6752] (4633 blocks away)
+"
+A2,badlands,0,4000,-5008,8832,6959,"The nearest totw_modded:badlands is at [-5008, ~, 8832] (6959 blocks away)
+"
+A2,badlands,4000,4000,7968,-1440,6733,"The nearest totw_modded:badlands is at [7968, ~, -1440] (6733 blocks away)
+"
+A2,ocean_warm,-4000,-4000,-7920,-3312,3979,"The nearest totw_modded:ocean_warm is at [-7920, ~, -3312] (3979 blocks away)
+"
+A2,ocean_warm,0,-4000,224,-6288,2298,"The nearest totw_modded:ocean_warm is at [224, ~, -6288] (2298 blocks away)
+"
+A2,ocean_warm,4000,-4000,4448,-2800,1280,"The nearest totw_modded:ocean_warm is at [4448, ~, -2800] (1280 blocks away)
+"
+A2,ocean_warm,-4000,0,-1872,2464,3255,"The nearest totw_modded:ocean_warm is at [-1872, ~, 2464] (3255 blocks away)
+"
+A2,ocean_warm,0,0,272,-640,695,"The nearest totw_modded:ocean_warm is at [272, ~, -640] (695 blocks away)
+"
+A2,ocean_warm,4000,0,3728,-512,579,"The nearest totw_modded:ocean_warm is at [3728, ~, -512] (579 blocks away)
+"
+A2,ocean_warm,-4000,4000,-1872,2464,2624,"The nearest totw_modded:ocean_warm is at [-1872, ~, 2464] (2624 blocks away)
+"
+A2,ocean_warm,0,4000,-1872,2464,2421,"The nearest totw_modded:ocean_warm is at [-1872, ~, 2464] (2421 blocks away)
+"
+A2,ocean_warm,4000,4000,2336,3840,1671,"The nearest totw_modded:ocean_warm is at [2336, ~, 3840] (1671 blocks away)
+"
+A2,ocean,-4000,-4000,-1200,-5696,3273,"The nearest totw_modded:ocean is at [-1200, ~, -5696] (3273 blocks away)
+"
+A2,ocean,0,-4000,-1200,-5696,2077,"The nearest totw_modded:ocean is at [-1200, ~, -5696] (2077 blocks away)
+"
+A2,ocean,4000,-4000,256,-7792,5328,"The nearest totw_modded:ocean is at [256, ~, -7792] (5328 blocks away)
+"
+A2,ocean,-4000,0,-6176,928,2365,"The nearest totw_modded:ocean is at [-6176, ~, 928] (2365 blocks away)
+"
+A2,ocean,0,0,3040,-608,3100,"The nearest totw_modded:ocean is at [3040, ~, -608] (3100 blocks away)
+"
+A2,ocean,4000,0,3040,-608,1136,"The nearest totw_modded:ocean is at [3040, ~, -608] (1136 blocks away)
+"
+A2,ocean,-4000,4000,-6176,928,3764,"The nearest totw_modded:ocean is at [-6176, ~, 928] (3764 blocks away)
+"
+A2,ocean,0,4000,2272,4368,2301,"The nearest totw_modded:ocean is at [2272, ~, 4368] (2301 blocks away)
+"
+A2,ocean,4000,4000,4496,4336,599,"The nearest totw_modded:ocean is at [4496, ~, 4336] (599 blocks away)
+"

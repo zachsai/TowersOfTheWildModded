@@ -1,0 +1,5 @@
+# mods loaded (from logs/debug.log or latest.log)
+[main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file Terralith_1.20.x_v2.5.4.jar with {terralith} mods - versions {2.5.4}
+[main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file forge-1.20.1-47.4.29-universal.jar with {forge} mods - versions {47.4.29}
+[main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file server-1.20.1-20230612.114412-srg.jar with {minecraft} mods - versions {1.20.1}
+[main/DEBUG] [net.minecraftforge.fml.loading.moddiscovery.ModFileInfo/LOADING]: Found valid mod file totw_modded-forge-1.20.1-1.0.7.jar with {totw_modded} mods - versions {1.0.7}

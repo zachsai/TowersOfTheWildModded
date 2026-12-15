@@ -1,0 +1,132 @@
+combo,biome,x,y,z,regular_tower,desert_tower,ice_tower,derelict_tower,derelict_grass_tower,jungle_tower,badlands_tower,ocean_tower,ocean_warm_tower,any_tower,position_sanity
+FIX120_A,minecraft:plains,-800,64,-96,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:sunflower_plains,-1216,64,480,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:snowy_plains,-3488,64,2176,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,minecraft:ice_spikes,-4352,64,1568,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,minecraft:desert,4288,128,-3968,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_A,minecraft:swamp,1984,128,-1344,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:mangrove_swamp,-608,64,-2304,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:forest,672,64,-544,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:flower_forest,-1344,64,-1088,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,minecraft:birch_forest,736,64,-896,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,minecraft:dark_forest,672,64,-1248,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,minecraft:old_growth_birch_forest,1024,64,-1024,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,minecraft:old_growth_pine_taiga,1216,64,-64,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:old_growth_spruce_taiga,1856,64,-416,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:taiga,1344,64,-1440,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:snowy_taiga,-3520,64,2496,yes,no,yes,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:savanna,-158,64,34,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:savanna_plateau,-800,64,-542,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:windswept_hills,-4064,64,2752,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:windswept_gravelly_hills,-4128,64,2688,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:windswept_forest,2208,64,5088,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:windswept_savanna,1730,64,2656,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:jungle,352,64,160,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_A,minecraft:sparse_jungle,126,64,128,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_A,minecraft:bamboo_jungle,482,64,288,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_A,minecraft:badlands,-544,64,2656,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,minecraft:eroded_badlands,-576,64,2528,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,minecraft:wooded_badlands,-1088,64,1632,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,minecraft:meadow,-1120,64,96,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:cherry_grove,-1120,128,160,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:grove,-3168,128,-3200,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,minecraft:snowy_slopes,-1248,128,544,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:frozen_peaks,-1152,128,320,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:jagged_peaks,-1696,128,832,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:stony_peaks,-1344,128,1216,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,minecraft:river,96,64,128,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:frozen_river,-3458,64,2144,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:beach,-96,64,96,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:snowy_beach,-3456,64,2208,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:stony_shore,-1600,64,1984,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:warm_ocean,-128,64,1792,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:lukewarm_ocean,32,64,32,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:deep_lukewarm_ocean,0,64,0,no,no,no,no,no,no,no,no,yes,yes,ok
+FIX120_A,minecraft:ocean,576,64,-544,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:deep_ocean,480,64,-672,no,no,no,no,no,no,no,yes,no,yes,ok
+FIX120_A,minecraft:cold_ocean,1344,64,-1344,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:deep_cold_ocean,1346,64,-1280,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:frozen_ocean,-3392,64,2400,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:deep_frozen_ocean,-3552,64,3744,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,minecraft:mushroom_fields,224,64,-800,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:alpine_grove,-3136,128,4640,yes,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:alpine_highlands,-1312,128,64,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:amethyst_canyon,3968,128,-4192,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_A,terralith:amethyst_rainforest,-2016,64,-2496,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_A,terralith:ancient_sands,4960,64,-1440,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,terralith:arid_highlands,-192,64,160,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:ashen_savanna,-1184,64,1986,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:basalt_cliffs,-256,64,2976,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:birch_taiga,-1120,128,480,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:blooming_plateau,1824,64,2688,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:blooming_valley,1792,64,2624,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:brushland,-128,64,128,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:bryce_canyon,-4992,64,-2592,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,terralith:caldera,-2144,128,3872,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:cloud_forest,-5792,64,3424,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:cold_shrubland,-2560,64,192,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:desert_canyon,4256,64,-4128,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:desert_oasis,-4798,64,-2272,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:desert_spires,2528,64,-4768,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:emerald_peaks,4768,192,6144,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:forested_highlands,768,64,-320,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:fractured_savanna,1888,64,-4384,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:frozen_cliffs,5152,128,6240,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:glacial_chasm,-4224,64,2720,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:granite_cliffs,-1312,64,2272,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:gravel_beach,-704,64,256,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:gravel_desert,-2656,64,1024,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:haze_mountain,2430,64,-4224,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:highlands,736,64,-672,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:hot_shrubland,-448,64,160,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:ice_marsh,-3328,64,3808,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:jungle_mountains,1474,128,-4192,yes,no,no,yes,yes,yes,no,no,no,yes,ok
+FIX120_A,terralith:lavender_forest,-3808,64,3360,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:lavender_valley,1824,64,3424,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:lush_desert,-4960,64,-2560,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:lush_valley,-5312,64,1920,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:mirage_isles,4576,64,4224,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:moonlight_grove,-3936,64,3424,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:moonlight_valley,-3168,64,128,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:orchid_swamp,-768,64,-2272,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:painted_mountains,-1696,192,9792,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,terralith:red_oasis,5312,64,-6336,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,terralith:rocky_jungle,800,64,256,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_A,terralith:rocky_mountains,-1088,128,416,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:rocky_shrubland,-4382,128,2592,yes,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:sakura_grove,2306,64,-1856,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:sakura_valley,4000,64,-4544,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:sandstone_valley,4224,128,-4192,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:savanna_badlands,-448,64,2624,yes,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,terralith:savanna_slopes,-1376,128,1024,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:scarlet_mountains,-2912,128,4736,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:shield,1696,64,-800,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:shield_clearing,-3680,64,-4096,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:shrubland,416,64,162,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:siberian_grove,5600,128,5632,yes,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:siberian_taiga,-3840,64,3776,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:skylands_autumn,-606,64,-4352,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:skylands_spring,-2144,64,-1984,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:skylands_summer,-608,64,544,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:skylands_winter,-800,64,5664,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:snowy_badlands,7424,64,1664,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:snowy_cherry_grove,-3264,128,4992,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:snowy_maple_forest,-1984,64,-96,yes,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:snowy_shield,-2048,128,-96,yes,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:steppe,1696,64,-896,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:stony_spires,-5184,64,2656,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:temperate_highlands,800,64,96,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:tropical_jungle,-1024,64,1024,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_A,terralith:valley_clearing,-1344,64,736,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:volcanic_crater,-288,64,2912,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:volcanic_peaks,-704,128,2496,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:warm_river,4256,64,-4096,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:warped_mesa,-1248,64,8192,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,terralith:white_cliffs,-2080,128,4448,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:white_mesa,1984,128,-4288,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_A,terralith:windswept_spires,-5120,64,2688,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:wintry_forest,6688,64,1406,yes,no,yes,no,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:wintry_lowlands,-4768,64,-5408,yes,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_A,terralith:yellowstone,1568,64,-1504,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_A,terralith:yosemite_cliffs,-6048,192,-4384,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_A,terralith:yosemite_lowlands,-6112,128,-4256,yes,no,no,no,yes,no,no,no,no,yes,ok

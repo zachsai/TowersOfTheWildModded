@@ -1,0 +1,4 @@
+# startup and Towers-related log lines (trimmed)
+[15Dec2026 09:49:54.653] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (45.192s)! For help, type "help"
+[15Dec2026 10:04:28.172] [Worker-Main-3/ERROR] [net.minecraft.Util/]: Detected setBlock in a far chunk [50, -20], pos: MutableBlockPos{x=814, y=-24, z=-320}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / terralith:cave/thermal/dripstone]
+[15Dec2026 10:04:28.172] [Worker-Main-3/ERROR] [net.minecraft.Util/]: Detected setBlock in a far chunk [50, -20], pos: MutableBlockPos{x=814, y=-23, z=-320}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / terralith:cave/thermal/dripstone]
