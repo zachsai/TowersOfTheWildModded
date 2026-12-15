@@ -16,3 +16,16 @@ Zips contain the `world/` folder; `session.lock` excluded.
 - Game rules set: `doDaylightCycle` = `false`, `doWeatherCycle` = `false`
 - Game rule storage: `level.dat` -> `Data.GameRules` (string values; 45 rules). No game rule file under `data/` (only `data/raids.dat`).
 - Verified in level.dat: `DayTime` = 1000, `raining` = 0, `thundering` = 0, seed 12345, `GameType` 1 (creative), `Difficulty` 0 (peaceful)
+
+## 26.2-fabric
+
+- Zip: `26.2-fabric-world.zip`
+- Branch commit: `a3d1db5`
+- Java: 25 (Temurin 25.0.5.1), task `runServer` (Loom 1.17-SNAPSHOT, Fabric Loader 0.19.3, Fabric API 0.157.0+26.2)
+- Minecraft version: **26.2** (level.dat `Data.Version.Name`)
+- level.dat `DataVersion`: **4903**
+- Game rules set: `minecraft:advance_time` = `false`, `minecraft:advance_weather` = `false` (old `doDaylightCycle` / `doWeatherCycle` names are rejected by `/gamerule`)
+- Game rule storage: **`data/minecraft/game_rules.dat`** (`data` compound, namespaced keys, byte/int values; 58 rules). level.dat has no `GameRules` tag.
+- Other state moved out of level.dat in this version: time in `data/minecraft/world_clocks.dat` (`minecraft:overworld.total_ticks` = 1000), weather in `data/minecraft/weather.dat` (`raining` = 0, `thundering` = 0), seed in `data/minecraft/world_gen_settings.dat` (12345). Difficulty in level.dat `Data.difficulty_settings` (`peaceful`), `GameType` 1 (creative).
+- Dimensions live under `dimensions/minecraft/<dim>/` (no `DIM-1`/`DIM1`). `time query daytime` is not valid on 26.2; `time set 1000` reports `Set minecraft:overworld to 1000 tick(s)`.
+- Zip is small because 26.x keeps no permanent spawn chunks; only the initial spawn area was generated.
