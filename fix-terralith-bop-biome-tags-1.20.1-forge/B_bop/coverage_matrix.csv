@@ -1,0 +1,113 @@
+combo,biome,x,y,z,regular_tower,desert_tower,ice_tower,derelict_tower,derelict_grass_tower,jungle_tower,badlands_tower,ocean_tower,ocean_warm_tower,any_tower,position_sanity
+FIX120_B,minecraft:plains,-224,64,0,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:sunflower_plains,-1440,64,96,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:snowy_plains,-3902,64,3968,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,minecraft:ice_spikes,5600,64,1664,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,minecraft:desert,4576,64,-3136,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_B,minecraft:swamp,2272,64,2752,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:mangrove_swamp,1632,64,-4350,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:forest,-224,64,-32,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:flower_forest,1376,64,-768,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,minecraft:birch_forest,-768,64,288,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,minecraft:dark_forest,832,64,-864,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,minecraft:old_growth_birch_forest,928,64,-896,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,minecraft:old_growth_pine_taiga,-3136,64,992,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:old_growth_spruce_taiga,-2240,64,5058,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:taiga,1280,64,-1472,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:snowy_taiga,-3808,64,1792,yes,no,yes,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:savanna,-224,64,-96,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:savanna_plateau,-992,64,576,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:windswept_hills,-1856,64,1632,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:windswept_gravelly_hills,-3008,64,224,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:windswept_forest,-2240,64,2240,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:windswept_savanna,1088,64,2112,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:jungle,-512,64,192,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_B,minecraft:sparse_jungle,608,64,-286,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_B,minecraft:bamboo_jungle,672,64,-192,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_B,minecraft:badlands,4448,64,-3584,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_B,minecraft:eroded_badlands,4512,64,-3680,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_B,minecraft:wooded_badlands,4608,64,-3136,no,no,no,no,no,no,yes,no,no,yes,ok
+FIX120_B,minecraft:meadow,896,128,-352,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:cherry_grove,-1216,64,640,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:grove,864,128,-352,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,minecraft:snowy_slopes,-1184,64,576,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:frozen_peaks,-1088,64,352,yes,no,yes,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:jagged_peaks,-1216,128,-224,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:stony_peaks,928,64,736,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,minecraft:river,98,64,130,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:frozen_river,-3456,64,2560,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:beach,-96,64,96,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:snowy_beach,-3456,64,2176,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:stony_shore,480,64,-96,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:warm_ocean,4608,64,-1632,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:lukewarm_ocean,32,64,32,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:deep_lukewarm_ocean,0,64,0,no,no,no,no,no,no,no,no,yes,yes,ok
+FIX120_B,minecraft:ocean,576,64,-576,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:deep_ocean,480,64,-640,no,no,no,no,no,no,no,yes,no,yes,ok
+FIX120_B,minecraft:cold_ocean,1314,64,-1344,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:deep_cold_ocean,1344,64,-1312,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:frozen_ocean,-3424,64,2464,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:deep_frozen_ocean,-3520,64,3712,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,minecraft:mushroom_fields,3200,64,-384,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:aspen_glade,1440,64,-1760,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:auroral_garden,-3840,64,3488,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:bayou,224,64,1568,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:bog,-2654,64,-4832,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:cold_desert,-3550,64,2528,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:coniferous_forest,1568,64,-1344,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:crag,1760,64,-1056,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:dead_forest,-4896,64,-5120,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:dryland,4256,64,-4032,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:dune_beach,448,64,-1152,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:field,1216,64,-1536,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:fir_clearing,1792,64,-864,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:floodplain,160,64,128,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_B,biomesoplenty:forested_field,-3392,64,1248,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:fungal_jungle,-1184,64,1344,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_B,biomesoplenty:glowing_grotto,164,0,128,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:grassland,896,64,-864,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:gravel_beach,1216,64,-1568,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:highland,-1120,64,480,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:hot_springs,-3136,64,4000,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:jacaranda_glade,-1056,64,512,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:jade_cliffs,800,64,-416,yes,no,no,yes,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:lavender_field,-1216,64,64,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:lush_desert,4224,64,-4032,no,yes,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:lush_savanna,4160,64,-4256,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:maple_woods,1120,64,-1696,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:marsh,-1854,64,1856,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:mediterranean_forest,-96,64,192,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:moor,-3136,64,-2944,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:muskeg,-3456,64,2144,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:mystic_grove,1120,64,-1440,no,no,no,no,no,no,no,no,no,NO TOWER,"biome check failed: Test failed
+"
+FIX120_B,biomesoplenty:old_growth_dead_forest,-4768,64,-5344,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:old_growth_woodland,-192,64,160,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:ominous_woods,1440,64,-1408,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:orchard,672,64,-544,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:origin_valley,9888,64,3712,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:overgrown_greens,736,64,-864,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:pasture,-1474,64,-96,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:prairie,-1024,64,544,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:pumpkin_patch,1344,64,-1696,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:rainforest,126,64,128,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_B,biomesoplenty:redwood_forest,992,64,-288,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:rocky_rainforest,480,64,224,no,no,no,no,no,yes,no,no,no,yes,ok
+FIX120_B,biomesoplenty:rocky_shrubland,928,64,-640,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:scrubland,-130,64,128,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:seasonal_forest,-2080,64,-256,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:shrubland,704,64,-672,yes,no,no,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:snowblossom_grove,-3744,64,2304,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:snowy_coniferous_forest,-3456,64,2624,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:snowy_fir_clearing,-3616,64,2528,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:snowy_maple_woods,-3744,64,2272,no,no,yes,no,no,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:spider_nest,802,64,128,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:tropics,3458,64,-256,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:tundra,-3744,64,2624,yes,no,no,no,yes,no,no,no,no,yes,ok
+FIX120_B,biomesoplenty:volcanic_plains,194,64,162,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:volcano,480,64,0,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:wasteland,4192,64,-4160,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:wasteland_steppe,4288,64,-4256,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:wetland,-2848,64,3168,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:wintry_origin_valley,9920,64,3648,no,no,no,no,no,no,no,no,no,NO TOWER,ok
+FIX120_B,biomesoplenty:woodland,-128,64,96,yes,no,no,no,no,no,no,no,no,yes,ok
