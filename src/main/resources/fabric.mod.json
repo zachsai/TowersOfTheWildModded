@@ -3,7 +3,7 @@
 	"id": "totw_modded",
 	"version": "${version}",
 	"name": "Towers Of The Wild: Modded",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Towers of the Wild for modern Minecraft, with datapack-driven tower generation across many biomes.",
 	"authors": [
 		"celsiusqc"
 	],
@@ -20,9 +20,6 @@
 		],
 		"client": [
 			"net.celsiusqc.totw_modded.TowersOfTheWildModdedClient"
-		],
-		"fabric-datagen": [
-			"net.celsiusqc.totw_modded.TowersOfTheWildModdedDataGenerator"
 		]
 	},
 	"mixins": [
