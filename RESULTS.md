@@ -1,0 +1,8 @@
+# Towers of the Wild Modded: 1.19.x tag spam fix results
+
+Fixes: optional biome entries for other mods' biomes (no more "Couldn't load tag" errors), advancement root icon changed to lodestone (tree loads without Waystones). Fabric also drops the unused datagen entrypoint and gets a real description. Each folder has the jar exactly as Gradle built it, SHA256SUMS, and notes.md.
+
+| Base branch | Fix branch | Head sha | Jar | sha256 | Version | Dev check | Notes |
+|---|---|---|---|---|---|---|---|
+| 1.19.2-fabric | `fix/tag-spam-1.19.2-fabric` | `86eb00089a67` | `totw_modded-fabric-1.19.2-1.0.7.jar` | `2e6f4e7a556b1cd6b581150f73d2332a19e28fb99d9f276123482eed04b17b92` | 1.0.7 | PASS | Tag errors 11 -> 0; advancements 1179 -> 1185; locate regular/ice OK; runDatagen OK before and after (old entry was empty, not crashing on 1.19) |
+| 1.19.4-fabric | `fix/tag-spam-1.19.4-fabric` | `ac31849f5200` | `totw_modded-fabric-1.19.4-1.0.6.jar` | `e6eefba9b104fe5660e89dbe79dac515ce0b3fef68ebe25a7ec841dec49b59b3` | 1.0.6 | PASS | Tag errors 11 -> 0; advancements 1179 -> 1185; locate regular/ice OK; runDatagen OK before and after (old entry was empty, not crashing on 1.19) |
