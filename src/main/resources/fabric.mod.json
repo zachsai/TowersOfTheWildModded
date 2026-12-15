@@ -3,7 +3,7 @@
 	"id": "totw_modded",
 	"version": "${version}",
 	"name": "Towers of the Wild Modded",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Towers of the Wild for modern Minecraft, with datapack-driven tower generation across many biomes.",
 	"authors": [
 		"celsiusqc"
 	],
