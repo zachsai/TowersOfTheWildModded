@@ -2,7 +2,7 @@
     "parent": "totw_modded:root",
     "display": {
         "icon": {
-            "item": "minecraft:blue_ice"
+            "id": "minecraft:blue_ice"
         },
         "title": {
             "translate": "Brrrrrr"
