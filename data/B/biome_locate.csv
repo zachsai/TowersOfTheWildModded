@@ -1,0 +1,223 @@
+combo,biome,result,origin_x,origin_z,x,y,z,distance,raw_reply
+B,minecraft:plains,found,0,0,-224,64,0,224,"The nearest minecraft:plains is at [-224, 64, 0] (224 blocks away)
+"
+B,minecraft:sunflower_plains,found,0,0,-1440,64,96,1443,"The nearest minecraft:sunflower_plains is at [-1440, 64, 96] (1443 blocks away)
+"
+B,minecraft:snowy_plains,found,0,0,-3904,64,3968,5566,"The nearest minecraft:snowy_plains is at [-3904, 64, 3968] (5566 blocks away)
+"
+B,minecraft:ice_spikes,found,0,0,5600,64,1664,5841,"The nearest minecraft:ice_spikes is at [5600, 64, 1664] (5841 blocks away)
+"
+B,minecraft:desert,found,0,0,4576,64,-3136,5547,"The nearest minecraft:desert is at [4576, 64, -3136] (5547 blocks away)
+"
+B,minecraft:swamp,found,0,0,2272,64,2752,3568,"The nearest minecraft:swamp is at [2272, 64, 2752] (3568 blocks away)
+"
+B,minecraft:mangrove_swamp,found,0,0,1632,64,-4352,4647,"The nearest minecraft:mangrove_swamp is at [1632, 64, -4352] (4647 blocks away)
+"
+B,minecraft:forest,found,0,0,-224,64,-32,226,"The nearest minecraft:forest is at [-224, 64, -32] (226 blocks away)
+"
+B,minecraft:flower_forest,found,0,0,1376,64,-768,1575,"The nearest minecraft:flower_forest is at [1376, 64, -768] (1575 blocks away)
+"
+B,minecraft:birch_forest,found,0,0,-768,64,288,820,"The nearest minecraft:birch_forest is at [-768, 64, 288] (820 blocks away)
+"
+B,minecraft:dark_forest,found,0,0,832,64,-864,1199,"The nearest minecraft:dark_forest is at [832, 64, -864] (1199 blocks away)
+"
+B,minecraft:old_growth_birch_forest,found,0,0,928,64,-896,1289,"The nearest minecraft:old_growth_birch_forest is at [928, 64, -896] (1289 blocks away)
+"
+B,minecraft:old_growth_pine_taiga,found,0,0,-3136,64,992,3289,"The nearest minecraft:old_growth_pine_taiga is at [-3136, 64, 992] (3289 blocks away)
+"
+B,minecraft:old_growth_spruce_taiga,found,0,0,-2240,64,5056,5529,"The nearest minecraft:old_growth_spruce_taiga is at [-2240, 64, 5056] (5529 blocks away)
+"
+B,minecraft:taiga,found,0,0,1280,64,-1472,1950,"The nearest minecraft:taiga is at [1280, 64, -1472] (1950 blocks away)
+"
+B,minecraft:snowy_taiga,found,0,0,-3808,64,1792,4208,"The nearest minecraft:snowy_taiga is at [-3808, 64, 1792] (4208 blocks away)
+"
+B,minecraft:savanna,found,0,0,-224,64,-96,243,"The nearest minecraft:savanna is at [-224, 64, -96] (243 blocks away)
+"
+B,minecraft:savanna_plateau,found,0,0,-992,64,576,1147,"The nearest minecraft:savanna_plateau is at [-992, 64, 576] (1147 blocks away)
+"
+B,minecraft:windswept_hills,found,0,0,-1856,64,1632,2471,"The nearest minecraft:windswept_hills is at [-1856, 64, 1632] (2471 blocks away)
+"
+B,minecraft:windswept_gravelly_hills,found,0,0,-3008,64,224,3016,"The nearest minecraft:windswept_gravelly_hills is at [-3008, 64, 224] (3016 blocks away)
+"
+B,minecraft:windswept_forest,found,0,0,-2240,64,2240,3167,"The nearest minecraft:windswept_forest is at [-2240, 64, 2240] (3167 blocks away)
+"
+B,minecraft:windswept_savanna,found,0,0,1088,64,2112,2375,"The nearest minecraft:windswept_savanna is at [1088, 64, 2112] (2375 blocks away)
+"
+B,minecraft:jungle,found,0,0,-512,64,192,546,"The nearest minecraft:jungle is at [-512, 64, 192] (546 blocks away)
+"
+B,minecraft:sparse_jungle,found,0,0,608,64,-288,672,"The nearest minecraft:sparse_jungle is at [608, 64, -288] (672 blocks away)
+"
+B,minecraft:bamboo_jungle,found,0,0,672,64,-192,698,"The nearest minecraft:bamboo_jungle is at [672, 64, -192] (698 blocks away)
+"
+B,minecraft:badlands,found,0,0,4448,64,-3584,5712,"The nearest minecraft:badlands is at [4448, 64, -3584] (5712 blocks away)
+"
+B,minecraft:eroded_badlands,found,0,0,4512,64,-3680,5822,"The nearest minecraft:eroded_badlands is at [4512, 64, -3680] (5822 blocks away)
+"
+B,minecraft:wooded_badlands,found,0,0,4608,64,-3136,5573,"The nearest minecraft:wooded_badlands is at [4608, 64, -3136] (5573 blocks away)
+"
+B,minecraft:meadow,found,0,0,896,128,-352,964,"The nearest minecraft:meadow is at [896, 128, -352] (964 blocks away)
+"
+B,minecraft:cherry_grove,found,0,0,-1216,64,640,1374,"The nearest minecraft:cherry_grove is at [-1216, 64, 640] (1374 blocks away)
+"
+B,minecraft:grove,found,0,0,864,128,-352,935,"The nearest minecraft:grove is at [864, 128, -352] (935 blocks away)
+"
+B,minecraft:snowy_slopes,found,0,0,-1184,64,576,1316,"The nearest minecraft:snowy_slopes is at [-1184, 64, 576] (1316 blocks away)
+"
+B,minecraft:frozen_peaks,found,0,0,-1088,64,352,1143,"The nearest minecraft:frozen_peaks is at [-1088, 64, 352] (1143 blocks away)
+"
+B,minecraft:jagged_peaks,found,0,0,-1216,128,-224,1238,"The nearest minecraft:jagged_peaks is at [-1216, 128, -224] (1238 blocks away)
+"
+B,minecraft:stony_peaks,found,0,0,928,64,736,1184,"The nearest minecraft:stony_peaks is at [928, 64, 736] (1184 blocks away)
+"
+B,minecraft:river,found,0,0,96,64,128,160,"The nearest minecraft:river is at [96, 64, 128] (160 blocks away)
+"
+B,minecraft:frozen_river,found,0,0,-3456,64,2560,4300,"The nearest minecraft:frozen_river is at [-3456, 64, 2560] (4300 blocks away)
+"
+B,minecraft:beach,found,0,0,-96,64,96,135,"The nearest minecraft:beach is at [-96, 64, 96] (135 blocks away)
+"
+B,minecraft:snowy_beach,found,0,0,-3456,64,2176,4083,"The nearest minecraft:snowy_beach is at [-3456, 64, 2176] (4083 blocks away)
+"
+B,minecraft:stony_shore,found,0,0,480,64,-96,489,"The nearest minecraft:stony_shore is at [480, 64, -96] (489 blocks away)
+"
+B,minecraft:warm_ocean,found,0,0,4608,64,-1632,4888,"The nearest minecraft:warm_ocean is at [4608, 64, -1632] (4888 blocks away)
+"
+B,minecraft:lukewarm_ocean,found,0,0,32,64,32,45,"The nearest minecraft:lukewarm_ocean is at [32, 64, 32] (45 blocks away)
+"
+B,minecraft:deep_lukewarm_ocean,found,0,0,0,64,0,0,"The nearest minecraft:deep_lukewarm_ocean is at [0, 64, 0] (0 blocks away)
+"
+B,minecraft:ocean,found,0,0,576,64,-576,814,"The nearest minecraft:ocean is at [576, 64, -576] (814 blocks away)
+"
+B,minecraft:deep_ocean,found,0,0,480,64,-640,800,"The nearest minecraft:deep_ocean is at [480, 64, -640] (800 blocks away)
+"
+B,minecraft:cold_ocean,found,0,0,1312,64,-1344,1878,"The nearest minecraft:cold_ocean is at [1312, 64, -1344] (1878 blocks away)
+"
+B,minecraft:deep_cold_ocean,found,0,0,1344,64,-1312,1878,"The nearest minecraft:deep_cold_ocean is at [1344, 64, -1312] (1878 blocks away)
+"
+B,minecraft:frozen_ocean,found,0,0,-3424,64,2464,4218,"The nearest minecraft:frozen_ocean is at [-3424, 64, 2464] (4218 blocks away)
+"
+B,minecraft:deep_frozen_ocean,found,0,0,-3520,64,3712,5115,"The nearest minecraft:deep_frozen_ocean is at [-3520, 64, 3712] (5115 blocks away)
+"
+B,minecraft:mushroom_fields,found,0,0,3200,64,-384,3222,"The nearest minecraft:mushroom_fields is at [3200, 64, -384] (3222 blocks away)
+"
+B,biomesoplenty:aspen_glade,found,0,0,1440,64,-1760,2274,"The nearest biomesoplenty:aspen_glade is at [1440, 64, -1760] (2274 blocks away)
+"
+B,biomesoplenty:auroral_garden,found,0,0,-3840,64,3488,5187,"The nearest biomesoplenty:auroral_garden is at [-3840, 64, 3488] (5187 blocks away)
+"
+B,biomesoplenty:bayou,found,0,0,224,64,1568,1583,"The nearest biomesoplenty:bayou is at [224, 64, 1568] (1583 blocks away)
+"
+B,biomesoplenty:bog,found,0,0,-2656,64,-4832,5513,"The nearest biomesoplenty:bog is at [-2656, 64, -4832] (5513 blocks away)
+"
+B,biomesoplenty:cold_desert,found,0,0,-3552,64,2528,4359,"The nearest biomesoplenty:cold_desert is at [-3552, 64, 2528] (4359 blocks away)
+"
+B,biomesoplenty:coniferous_forest,found,0,0,1568,64,-1344,2065,"The nearest biomesoplenty:coniferous_forest is at [1568, 64, -1344] (2065 blocks away)
+"
+B,biomesoplenty:crag,found,0,0,1760,64,-1056,2052,"The nearest biomesoplenty:crag is at [1760, 64, -1056] (2052 blocks away)
+"
+B,biomesoplenty:dead_forest,found,0,0,-4896,64,-5120,7084,"The nearest biomesoplenty:dead_forest is at [-4896, 64, -5120] (7084 blocks away)
+"
+B,biomesoplenty:dryland,found,0,0,4256,64,-4032,5862,"The nearest biomesoplenty:dryland is at [4256, 64, -4032] (5862 blocks away)
+"
+B,biomesoplenty:dune_beach,found,0,0,448,64,-1152,1236,"The nearest biomesoplenty:dune_beach is at [448, 64, -1152] (1236 blocks away)
+"
+B,biomesoplenty:field,found,0,0,1216,64,-1536,1959,"The nearest biomesoplenty:field is at [1216, 64, -1536] (1959 blocks away)
+"
+B,biomesoplenty:fir_clearing,found,0,0,1792,64,-864,1989,"The nearest biomesoplenty:fir_clearing is at [1792, 64, -864] (1989 blocks away)
+"
+B,biomesoplenty:floodplain,found,0,0,160,64,128,204,"The nearest biomesoplenty:floodplain is at [160, 64, 128] (204 blocks away)
+"
+B,biomesoplenty:forested_field,found,0,0,-3392,64,1248,3614,"The nearest biomesoplenty:forested_field is at [-3392, 64, 1248] (3614 blocks away)
+"
+B,biomesoplenty:fungal_jungle,found,0,0,-1184,64,1344,1791,"The nearest biomesoplenty:fungal_jungle is at [-1184, 64, 1344] (1791 blocks away)
+"
+B,biomesoplenty:glowing_grotto,found,0,0,160,0,128,214,"The nearest biomesoplenty:glowing_grotto is at [160, 0, 128] (214 blocks away)
+"
+B,biomesoplenty:grassland,found,0,0,896,64,-864,1244,"The nearest biomesoplenty:grassland is at [896, 64, -864] (1244 blocks away)
+"
+B,biomesoplenty:gravel_beach,found,0,0,1216,64,-1568,1984,"The nearest biomesoplenty:gravel_beach is at [1216, 64, -1568] (1984 blocks away)
+"
+B,biomesoplenty:highland,found,0,0,-1120,64,480,1218,"The nearest biomesoplenty:highland is at [-1120, 64, 480] (1218 blocks away)
+"
+B,biomesoplenty:hot_springs,found,0,0,-3136,64,4000,5082,"The nearest biomesoplenty:hot_springs is at [-3136, 64, 4000] (5082 blocks away)
+"
+B,biomesoplenty:jacaranda_glade,found,0,0,-1056,64,512,1173,"The nearest biomesoplenty:jacaranda_glade is at [-1056, 64, 512] (1173 blocks away)
+"
+B,biomesoplenty:jade_cliffs,found,0,0,800,64,-416,901,"The nearest biomesoplenty:jade_cliffs is at [800, 64, -416] (901 blocks away)
+"
+B,biomesoplenty:lavender_field,found,0,0,-1216,64,64,1217,"The nearest biomesoplenty:lavender_field is at [-1216, 64, 64] (1217 blocks away)
+"
+B,biomesoplenty:lush_desert,found,0,0,4224,64,-4032,5839,"The nearest biomesoplenty:lush_desert is at [4224, 64, -4032] (5839 blocks away)
+"
+B,biomesoplenty:lush_savanna,found,0,0,4160,64,-4256,5951,"The nearest biomesoplenty:lush_savanna is at [4160, 64, -4256] (5951 blocks away)
+"
+B,biomesoplenty:maple_woods,found,0,0,1120,64,-1696,2032,"The nearest biomesoplenty:maple_woods is at [1120, 64, -1696] (2032 blocks away)
+"
+B,biomesoplenty:marsh,found,0,0,-1856,64,1856,2624,"The nearest biomesoplenty:marsh is at [-1856, 64, 1856] (2624 blocks away)
+"
+B,biomesoplenty:mediterranean_forest,found,0,0,-96,64,192,214,"The nearest biomesoplenty:mediterranean_forest is at [-96, 64, 192] (214 blocks away)
+"
+B,biomesoplenty:moor,found,0,0,-3136,64,-2944,4301,"The nearest biomesoplenty:moor is at [-3136, 64, -2944] (4301 blocks away)
+"
+B,biomesoplenty:muskeg,found,0,0,-3456,64,2144,4067,"The nearest biomesoplenty:muskeg is at [-3456, 64, 2144] (4067 blocks away)
+"
+B,biomesoplenty:mystic_grove,found,0,0,1120,64,-1440,1824,"The nearest biomesoplenty:mystic_grove is at [1120, 64, -1440] (1824 blocks away)
+"
+B,biomesoplenty:old_growth_dead_forest,found,0,0,-4768,64,-5344,7161,"The nearest biomesoplenty:old_growth_dead_forest is at [-4768, 64, -5344] (7161 blocks away)
+"
+B,biomesoplenty:old_growth_woodland,found,0,0,-192,64,160,249,"The nearest biomesoplenty:old_growth_woodland is at [-192, 64, 160] (249 blocks away)
+"
+B,biomesoplenty:ominous_woods,found,0,0,1440,64,-1408,2013,"The nearest biomesoplenty:ominous_woods is at [1440, 64, -1408] (2013 blocks away)
+"
+B,biomesoplenty:orchard,found,0,0,672,64,-544,864,"The nearest biomesoplenty:orchard is at [672, 64, -544] (864 blocks away)
+"
+B,biomesoplenty:origin_valley,found,4000,4000,9888,64,3712,5895,"The nearest biomesoplenty:origin_valley is at [9888, 64, 3712] (5895 blocks away)
+"
+B,biomesoplenty:overgrown_greens,found,0,0,736,64,-864,1134,"The nearest biomesoplenty:overgrown_greens is at [736, 64, -864] (1134 blocks away)
+"
+B,biomesoplenty:pasture,found,0,0,-1472,64,-96,1475,"The nearest biomesoplenty:pasture is at [-1472, 64, -96] (1475 blocks away)
+"
+B,biomesoplenty:prairie,found,0,0,-1024,64,544,1159,"The nearest biomesoplenty:prairie is at [-1024, 64, 544] (1159 blocks away)
+"
+B,biomesoplenty:pumpkin_patch,found,0,0,1344,64,-1696,2163,"The nearest biomesoplenty:pumpkin_patch is at [1344, 64, -1696] (2163 blocks away)
+"
+B,biomesoplenty:rainforest,found,0,0,128,64,128,181,"The nearest biomesoplenty:rainforest is at [128, 64, 128] (181 blocks away)
+"
+B,biomesoplenty:redwood_forest,found,0,0,992,64,-288,1032,"The nearest biomesoplenty:redwood_forest is at [992, 64, -288] (1032 blocks away)
+"
+B,biomesoplenty:rocky_rainforest,found,0,0,480,64,224,529,"The nearest biomesoplenty:rocky_rainforest is at [480, 64, 224] (529 blocks away)
+"
+B,biomesoplenty:rocky_shrubland,found,0,0,928,64,-640,1127,"The nearest biomesoplenty:rocky_shrubland is at [928, 64, -640] (1127 blocks away)
+"
+B,biomesoplenty:scrubland,found,0,0,-128,64,128,181,"The nearest biomesoplenty:scrubland is at [-128, 64, 128] (181 blocks away)
+"
+B,biomesoplenty:seasonal_forest,found,0,0,-2080,64,-256,2095,"The nearest biomesoplenty:seasonal_forest is at [-2080, 64, -256] (2095 blocks away)
+"
+B,biomesoplenty:shrubland,found,0,0,704,64,-672,973,"The nearest biomesoplenty:shrubland is at [704, 64, -672] (973 blocks away)
+"
+B,biomesoplenty:snowblossom_grove,found,0,0,-3744,64,2304,4396,"The nearest biomesoplenty:snowblossom_grove is at [-3744, 64, 2304] (4396 blocks away)
+"
+B,biomesoplenty:snowy_coniferous_forest,found,0,0,-3456,64,2624,4339,"The nearest biomesoplenty:snowy_coniferous_forest is at [-3456, 64, 2624] (4339 blocks away)
+"
+B,biomesoplenty:snowy_fir_clearing,found,0,0,-3616,64,2528,4412,"The nearest biomesoplenty:snowy_fir_clearing is at [-3616, 64, 2528] (4412 blocks away)
+"
+B,biomesoplenty:snowy_maple_woods,found,0,0,-3744,64,2272,4379,"The nearest biomesoplenty:snowy_maple_woods is at [-3744, 64, 2272] (4379 blocks away)
+"
+B,biomesoplenty:spider_nest,found,0,0,800,64,128,810,"The nearest biomesoplenty:spider_nest is at [800, 64, 128] (810 blocks away)
+"
+B,biomesoplenty:tropics,found,0,0,3456,64,-256,3465,"The nearest biomesoplenty:tropics is at [3456, 64, -256] (3465 blocks away)
+"
+B,biomesoplenty:tundra,found,0,0,-3744,64,2624,4571,"The nearest biomesoplenty:tundra is at [-3744, 64, 2624] (4571 blocks away)
+"
+B,biomesoplenty:volcanic_plains,found,0,0,192,64,160,249,"The nearest biomesoplenty:volcanic_plains is at [192, 64, 160] (249 blocks away)
+"
+B,biomesoplenty:volcano,found,0,0,480,64,0,480,"The nearest biomesoplenty:volcano is at [480, 64, 0] (480 blocks away)
+"
+B,biomesoplenty:wasteland,found,0,0,4192,64,-4160,5905,"The nearest biomesoplenty:wasteland is at [4192, 64, -4160] (5905 blocks away)
+"
+B,biomesoplenty:wasteland_steppe,found,0,0,4288,64,-4256,6041,"The nearest biomesoplenty:wasteland_steppe is at [4288, 64, -4256] (6041 blocks away)
+"
+B,biomesoplenty:wetland,found,0,0,-2848,64,3168,4259,"The nearest biomesoplenty:wetland is at [-2848, 64, 3168] (4259 blocks away)
+"
+B,biomesoplenty:wintry_origin_valley,found,4000,4000,9920,64,3648,5930,"The nearest biomesoplenty:wintry_origin_valley is at [9920, 64, 3648] (5930 blocks away)
+"
+B,biomesoplenty:woodland,found,0,0,-128,64,96,160,"The nearest biomesoplenty:woodland is at [-128, 64, 96] (160 blocks away)
+"

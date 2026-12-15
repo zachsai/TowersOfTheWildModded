@@ -1,0 +1,2 @@
+# startup and Towers-related log lines (trimmed)
+[15Dec2026 09:30:31.701] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (34.591s)! For help, type "help"
