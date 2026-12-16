@@ -1,3 +1,7 @@
 {
-    "processors": []
+    "processors": [
+        {
+            "processor_type": "totw_modded:waystone_config"
+        }
+    ]
 }
