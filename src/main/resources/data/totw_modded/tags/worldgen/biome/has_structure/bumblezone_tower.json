@@ -2,7 +2,13 @@
     "replace": false,
     "required": false,
     "values": [
-        "the_bumblezone:crystal_canyon",
-        "the_bumblezone:pollinated_fields"
+        {
+            "id": "the_bumblezone:crystal_canyon",
+            "required": false
+        },
+        {
+            "id": "the_bumblezone:pollinated_fields",
+            "required": false
+        }
     ]
 }

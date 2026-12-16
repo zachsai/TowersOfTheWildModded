@@ -2,6 +2,9 @@
     "replace": false,
     "required": false,
     "values": [
-        "ad_astra:infernal_venus_barrens"
+        {
+            "id": "ad_astra:infernal_venus_barrens",
+            "required": false
+        }
     ]
 }
