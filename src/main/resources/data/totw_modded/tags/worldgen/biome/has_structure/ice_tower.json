@@ -17,8 +17,10 @@
       "id": "minecraft:ice_spikes"
     },
     {
-      "id": "#c:is_cold/overworld",
-      "required": false
+      "id": "minecraft:grove"
+    },
+    {
+      "id": "minecraft:jagged_peaks"
     }
   ]
 }
