@@ -1,0 +1,57 @@
+{
+    "replace": false,
+    "values": [
+        {
+            "id": "waystones:waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:mossy_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:sandy_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:blackstone_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:deepslate_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:end_stone_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:andesite_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:mossy_andesite_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:sandstone_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:mud_bricks_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:prismarine_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:purpur_waystone",
+            "required": false
+        },
+        {
+            "id": "waystones:red_nether_bricks_waystone",
+            "required": false
+        }
+    ]
+}
