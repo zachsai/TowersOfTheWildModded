@@ -1,0 +1,22 @@
+{
+    "processors": [
+        {
+            "processor_type": "minecraft:rule",
+            "rules": [
+                {
+                    "input_predicate": {
+                        "predicate_type": "minecraft:tag_match",
+                        "tag": "totw_modded:tower_waystones"
+                    },
+                    "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                    },
+                    "output_state": "minecraft:air",
+                    "block_entity_modifier": {
+                        "type": "minecraft:clear"
+                    }
+                }
+            ]
+        }
+    ]
+}
