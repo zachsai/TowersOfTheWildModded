@@ -1,11 +1,38 @@
 package net.celsiusqc.totw_modded;
 
+import net.celsiusqc.totw_modded.config.TotwConfig;
+import net.celsiusqc.totw_modded.worldgen.WaystoneConfigProcessor;
+import net.minecraftforge.event.server.ServerAboutToStartEvent;
+import net.minecraftforge.eventbus.api.bus.BusGroup;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.config.ModConfig;
+import net.minecraftforge.fml.event.config.ModConfigEvent;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
 // The value here should match an entry in the META-INF/mods.toml file.
-// The mod's content is entirely datapack-driven (worldgen structures), so no
-// registration or event handling is needed here.
+// Tower generation is datapack-driven; this class only registers the common config
+// and the waystone_config structure processor.
 @Mod(TowersOfTheWildModded.MODID)
 public final class TowersOfTheWildModded {
     public static final String MODID = "totw_modded";
+
+    public TowersOfTheWildModded(FMLJavaModLoadingContext context) {
+        BusGroup modBus = context.getModBusGroup();
+        WaystoneConfigProcessor.PROCESSORS.register(modBus);
+        context.registerConfig(ModConfig.Type.COMMON, TotwConfig.SPEC);
+        ModConfigEvent.Reloading.getBus(modBus).addListener(TowersOfTheWildModded::onConfigReloading);
+        ServerAboutToStartEvent.BUS.addListener(TowersOfTheWildModded::onServerAboutToStart);
+    }
+
+    private static void onConfigReloading(ModConfigEvent.Reloading event) {
+        if (event.getConfig().getSpec() == TotwConfig.SPEC) {
+            TotwConfig.clearCache();
+        }
+    }
+
+    // Re-check replacementBlock once per server start so a bad id is reported once, at startup.
+    private static void onServerAboutToStart(ServerAboutToStartEvent event) {
+        TotwConfig.clearCache();
+        TotwConfig.replacementState();
+    }
 }
