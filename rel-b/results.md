@@ -47,3 +47,19 @@
 - class major version: 69 (Java 25), all 3 mod classes
 - net/blay09 / Balm / Waystones entries: 0
 - errors: none
+
+## 26.1.2-neoforge
+- expected sha: 012f198c7f954e245e345f754baeb89e002752a7
+- built sha: 012f198c7f954e245e345f754baeb89e002752a7
+- minecraft_version=26.1.2, mod_version=1.1.3
+- JDK: OpenJDK 25.0.5.1
+- build: SUCCESS
+- jar: totw_modded-neoforge-26.1.2-1.1.3.jar (only jar in build/libs)
+- size: 288838 bytes
+- sha256: 3323f7db16c6f2afa6a86530317a3616f292c4f23f2d40e36921c213d8ad7c47
+- metadata: META-INF/neoforge.mods.toml `version="1.1.3"`
+- manifest Implementation-Version: none (not needed, version is literal)
+- class check: net/celsiusqc/totw_modded/config/TotwConfig.class; net/celsiusqc/totw_modded/worldgen/WaystoneConfigProcessor.class; data/totw_modded/tags/block/tower_waystones.json; data/totw_modded/worldgen/processor_list/waystone_swap.json
+- class major version: 69 (Java 25), all 3 mod classes
+- net/blay09 / Balm / Waystones entries: 0
+- errors: none
