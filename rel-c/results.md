@@ -8,7 +8,7 @@
 - gradle.properties: `minecraft_version=26.2`
 - gradle.properties: `mod_version=1.1.3`
 - java: /opt/jdk-25.0.5.1+2
-- build result: ok (first attempt failed on a network error: $(grep -m1 -oE Received status code [0-9]+[^.]* out/$B.gradle.try1.log), retried once)
+- build result: ok (first attempt failed: Received status code 429 from server: Too Many Requests; retried once)
 - jar: `totw_modded-neoforge-26.2-1.1.3.jar`
 - size: 288772 bytes
 - sha256: `bb82ae68b40b68e484b6466967f9f55df1c9ee747686444382189c4e09813f2f`
@@ -41,6 +41,33 @@
 - sha256: `fe21d08a837102d177cb1c11138f5084bc5f5455dbc1669ff352245e81f7550e`
 - metadata file: META-INF/neoforge.mods.toml
 - metadata version line: `5:version="1.2.3"`
+- manifest Implementation-Version: none (metadata version is literal, not ${file.jarVersion})
+- class check:
+  - data/totw_modded/tags/block/tower_waystones.json
+  - data/totw_modded/worldgen/processor_list/waystone_swap.json
+  - net/celsiusqc/totw_modded/config/TotwConfig.class
+  - net/celsiusqc/totw_modded/worldgen/WaystoneConfigProcessor.class
+  - TotwConfig.class count=1
+  - WaystoneConfigProcessor.class count=1
+  - tower_waystones.json count=1
+  - waystone_swap.json count=1
+- class major version: major version: 69 (count/major over all mod classes: 3 69)
+- net/blay09 / Waystones / Balm content: none
+
+## 26.4-neoforge
+
+- expected sha: `75d6eea01b6f1cb1530d0cc671431bdd79517142`
+- cloned head: `75d6eea01b6f1cb1530d0cc671431bdd79517142`
+- built sha: `75d6eea01b6f1cb1530d0cc671431bdd79517142`
+- gradle.properties: `minecraft_version=26.4`
+- gradle.properties: `mod_version=1.2.4`
+- java: /opt/jdk-25.0.5.1+2
+- build result: ok
+- jar: `totw_modded-neoforge-26.4-1.2.4.jar`
+- size: 283450 bytes
+- sha256: `0a975c98da4881d1c100f85eb69d11dbdb08580aeb4508d9942d516322acca49`
+- metadata file: META-INF/neoforge.mods.toml
+- metadata version line: `5:version="1.2.4"`
 - manifest Implementation-Version: none (metadata version is literal, not ${file.jarVersion})
 - class check:
   - data/totw_modded/tags/block/tower_waystones.json
