@@ -1,0 +1,9 @@
+Tower waystone TOML config, Fabric batch fab-a: done
+
+branch | commit | jar | size | sha256 | cases
+26.1-fabric | feat/waystone-toml-26.1-fabric 47054f95feaf5d47fc2cdf7c311b86af1cdd6bd8 | totw_modded-fabric-26.1-1.1.3.jar | 300001 bytes | 0988e273b6ed67617ee3cfb6e404b1c850d3c340ddd6955b389da6bc461c7179 | A-H PASS (stand-in)
+26.1.1-fabric | feat/waystone-toml-26.1.1-fabric 852b4213d9e75891b13a39e3a62d290c14905f3c | totw_modded-fabric-26.1.1-1.1.3.jar | 300004 bytes | 52f6050688e73e8fa40e89b8ffc28ea4a43867eb6868631aa0c90da1bc25ca2b | A-H PASS (stand-in)
+26.1.2-fabric | feat/waystone-toml-26.1.2-fabric b2195313a0e50a08f6fceafa0fdcf63be5097dca | totw_modded-fabric-26.1.2-1.1.3.jar | 300137 bytes | bd7f062a4a05ea81cd2498dbcb54295a6592d2bd78a6a5194538a95206d1263e | A-H PASS (real Waystones 26.1.2.19)
+26.2-fabric | feat/waystone-toml-26.2-fabric 192aba8fbf48bf2160f35bb4f04da53a2f063e39 | totw_modded-fabric-26.2-1.1.3.jar | 300046 bytes | 129ecd568e8e7be539d19ce26805e19442b28515a4405494facc35594b22cf36 | A-H PASS (real Waystones 26.2.0.16)
+
+Cases: A missing file created identical to the reference sample, B air, C lodestone, D unknown id (one warning), E Forge-written file + trailing comment, F no-waystones datapack, G oak_door, H extra parser check. Real Fabric dedicated server (Fabric Loader KnotServer with the built release jar). Details in verify/waystone-toml-<version>-fabric-results/notes.md.
