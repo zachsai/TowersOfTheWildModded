@@ -60,3 +60,24 @@
 - class major version: net/celsiusqc/totw_modded/config/TotwConfig.class   major version: 65 (all classes:       3 65 )
 - net/blay09 / Balm / Waystones entries in jar: 0
 
+## 1.21.11-forge
+- expected sha: eadb70bbac7934f257b54e7fc295aa0ab2c2e027
+- cloned head: eadb70bbac7934f257b54e7fc295aa0ab2c2e027
+- built sha: eadb70bbac7934f257b54e7fc295aa0ab2c2e027
+- gradle.properties: minecraft_version=1.21.11 mod_version=1.1.3 
+- java: openjdk version "21.0.13.1" 2026-11-17
+- build result: BUILD_TRY 1 RC 1;BUILD_TRY 2 RC 0;
+- jar: totw_modded-forge-1.21.11-1.1.3.jar
+- size: 289456 bytes
+- sha256: 3cdc053a3f6f78326e59b3a9fe40fb4cf0671802d67b9c674784a3a019358066
+- metadata version line: `META-INF/mods.toml: version="${file.jarVersion}"`
+- manifest line: `Implementation-Version: 1.1.3`
+- class check:
+  - FOUND net/celsiusqc/totw_modded/config/TotwConfig.class
+  - FOUND net/celsiusqc/totw_modded/worldgen/WaystoneConfigProcessor.class
+  - FOUND data/totw_modded/tags/block/tower_waystones.json
+  - FOUND data/totw_modded/worldgen/processor_list/waystone_swap.json
+- class major version: net/celsiusqc/totw_modded/config/TotwConfig.class   major version: 65 (all classes:       3 65 )
+- net/blay09 / Balm / Waystones entries in jar: 0
+- errors: try 1 failed configuring buildscript classpath: Could not HEAD https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/7/oss-parent-7.pom - status code 429 Too Many Requests; retry once succeeded
+
