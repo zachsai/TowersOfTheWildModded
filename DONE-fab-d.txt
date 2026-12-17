@@ -1,0 +1,19 @@
+Tower waystone TOML config for Fabric (no extra dependency): batch fab-d
+
+1.19.2-fabric
+  branch:  feat/waystone-toml-1.19.2-fabric (base c2277c431d2996537eae14ae9c2e53f8a1bdea5e)
+  commit:  fdb94bca2323b0e483cd97e3a0130c9a1e466a3e
+  jar:     totw_modded-fabric-1.19.2-1.0.8.jar
+  sha256:  c0807d26d8797e92ac19105aadf4d7b0b2bf8f446fb04046466b4256f20e79b3
+  results: verify/waystone-toml-1.19.2-fabric-results
+  server:  Fabric dedicated server 1.19.2, loader 0.15.7, Fabric API 0.77.0+1.19.2, Waystones 11.4.2+fabric-1.19.2 (real, no stand-in)
+  cases:   A pass, B pass, C pass, D pass (1 warning), E pass, F pass, G pass
+
+1.19.4-fabric
+  branch:  feat/waystone-toml-1.19.4-fabric (base e1ad28c67478295fca19d25e7eace43e6c61931a)
+  commit:  2b7f45964616db2005de1e8abcec3a84fe7c3c00
+  jar:     totw_modded-fabric-1.19.4-1.0.7.jar
+  sha256:  6d49c55e6e6680bcf08f65490b9cd015d15eb59c3a63d0e8ed0c93e6013fdb64
+  results: verify/waystone-toml-1.19.4-fabric-results
+  server:  Fabric dedicated server 1.19.4, loader 0.15.7, Fabric API 0.87.2+1.19.4, Waystones 13.1.0+fabric-1.19.4 (real, no stand-in)
+  cases:   A pass, B pass, C pass, D pass (1 warning), E pass, F pass, G pass
