@@ -1,0 +1,3 @@
+Release check complete.
+Feature branch: feat/waystone-toml-1.20.1-forge at 794c7393684a8dce5f68a63397ab3a7ed7776b76
+All cases A-H passed. See notes.md.
