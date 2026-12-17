@@ -1,0 +1,106 @@
+package net.celsiusqc.totw_modded.worldgen;
+
+import com.mojang.serialization.Codec;
+import net.celsiusqc.totw_modded.config.TotwConfig;
+import net.minecraft.block.Block;
+import net.minecraft.block.BlockState;
+import net.minecraft.block.Blocks;
+import net.minecraft.block.enums.DoubleBlockHalf;
+import net.minecraft.state.property.DirectionProperty;
+import net.minecraft.state.property.Properties;
+import net.minecraft.state.property.Property;
+import net.minecraft.structure.StructurePlacementData;
+import net.minecraft.structure.StructureTemplate;
+import net.minecraft.structure.processor.StructureProcessor;
+import net.minecraft.structure.processor.StructureProcessorType;
+import net.minecraft.tag.TagKey;
+import net.minecraft.util.Identifier;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.util.math.Direction;
+import net.minecraft.util.registry.Registry;
+import net.minecraft.world.WorldView;
+import org.jetbrains.annotations.Nullable;
+
+/**
+ * Removes or replaces tower waystones according to totw_modded-common.toml.
+ * Does nothing while waystones = true.
+ */
+public class WaystoneConfigProcessor extends StructureProcessor {
+    public static final String MOD_ID = "totw_modded";
+    public static final TagKey<Block> TOWER_WAYSTONES =
+            TagKey.of(Registry.BLOCK_KEY, new Identifier(MOD_ID, "tower_waystones"));
+
+    public static final WaystoneConfigProcessor INSTANCE = new WaystoneConfigProcessor();
+    public static final Codec<WaystoneConfigProcessor> CODEC = Codec.unit(() -> INSTANCE);
+    public static StructureProcessorType<WaystoneConfigProcessor> TYPE;
+
+    private WaystoneConfigProcessor() {
+    }
+
+    /** Registers totw_modded:waystone_config in the vanilla structure processor registry. */
+    public static void register() {
+        TYPE = Registry.register(Registry.STRUCTURE_PROCESSOR, new Identifier(MOD_ID, "waystone_config"), () -> CODEC);
+    }
+
+    @Nullable
+    @Override
+    public StructureTemplate.StructureBlockInfo process(WorldView world, BlockPos pos, BlockPos pivot,
+                                                        StructureTemplate.StructureBlockInfo originalBlockInfo,
+                                                        StructureTemplate.StructureBlockInfo currentBlockInfo,
+                                                        StructurePlacementData data) {
+        if (currentBlockInfo == null) {
+            return null;
+        }
+        BlockState waystone = currentBlockInfo.state;
+        if (!waystone.isIn(TOWER_WAYSTONES) || TotwConfig.keepWaystones()) {
+            return currentBlockInfo;
+        }
+
+        BlockState replacement = TotwConfig.replacementState();
+        boolean upperHalf = isUpperHalf(waystone);
+        BlockState result;
+        if (replacement.contains(Properties.DOUBLE_BLOCK_HALF)) {
+            // Two-tall replacement: lower half where the waystone's lower half was, upper where the upper was.
+            result = copyFacing(waystone, replacement)
+                    .with(Properties.DOUBLE_BLOCK_HALF, upperHalf ? DoubleBlockHalf.UPPER : DoubleBlockHalf.LOWER);
+        } else if (upperHalf) {
+            // One-block replacement: only the lower spot gets it, so it is never stacked twice.
+            result = Blocks.AIR.getDefaultState();
+        } else {
+            result = copyFacing(waystone, replacement);
+        }
+        // Null NBT: the waystone's block entity data is dropped.
+        return new StructureTemplate.StructureBlockInfo(currentBlockInfo.pos, result, null);
+    }
+
+    /** Reads the waystone's "half" property; anything that is not "upper" counts as the lower half. */
+    private static boolean isUpperHalf(BlockState state) {
+        if (state.contains(Properties.DOUBLE_BLOCK_HALF)) {
+            return state.get(Properties.DOUBLE_BLOCK_HALF) == DoubleBlockHalf.UPPER;
+        }
+        Property<?> half = state.getBlock().getStateManager().getProperty("half");
+        return half != null && "upper".equals(valueName(state, half));
+    }
+
+    private static <T extends Comparable<T>> String valueName(BlockState state, Property<T> property) {
+        return property.name(state.get(property));
+    }
+
+    /** Copies the waystone's facing onto the replacement when the replacement can face that way. */
+    private static BlockState copyFacing(BlockState from, BlockState to) {
+        Property<?> fromFacing = from.getBlock().getStateManager().getProperty("facing");
+        Property<?> toFacing = to.getBlock().getStateManager().getProperty("facing");
+        if (fromFacing instanceof DirectionProperty fromDir && toFacing instanceof DirectionProperty toDir) {
+            Direction direction = from.get(fromDir);
+            if (toDir.getValues().contains(direction)) {
+                return to.with(toDir, direction);
+            }
+        }
+        return to;
+    }
+
+    @Override
+    protected StructureProcessorType<?> getType() {
+        return TYPE;
+    }
+}
