@@ -1,0 +1,24 @@
+Tower waystone TOML config for Fabric (no extra dependency) - batch fab-b
+
+26.4-fabric
+  branch:   feat/waystone-toml-26.4-fabric
+  commit:   00e4726372fe2b46c31669e16006a3c92f95c050
+  base:     d2f7ebaee51b164657a6c1efea600daff492bdf4 (origin/26.4-fabric)
+  jar:      totw_modded-fabric-26.4-1.2.3.jar
+  sha256:   bdf316839e197e366da84c15f76da7a865705b7f8b59d6717ebb718e54903bf0
+  results:  verify/waystone-toml-26.4-fabric-results
+  cases:    A pass, B pass, C pass, D pass (1 warning), E pass, F pass, G pass
+  server:   Fabric Loader 0.20.1, Fabric API 0.169.4+26.4, Waystones 26.4.0.1 + Balm 26.4.0.3
+
+26.3-fabric
+  branch:   feat/waystone-toml-26.3-fabric
+  commit:   aeecfb40cf5688c9982bc6cd07ae8a8aac8a3182
+  base:     4c3cd7edd9a33883ccf080079a6b62761c053840 (origin/26.3-fabric)
+  jar:      totw_modded-fabric-26.3-1.2.3.jar
+  sha256:   9bd74f5422b917f5ba138755954781998d714c37dba8cddc01a7187242345ef9
+  results:  verify/waystone-toml-26.3-fabric-results
+  cases:    A pass, B pass, C pass, D pass (1 warning), E pass, F pass, G pass
+  server:   Fabric Loader 0.20.1, Fabric API 0.169.4+26.3, Waystones 26.3.0.4 + Balm 26.3.0.4 + Shogi 26.3.0.3
+  license:  CC0 -> All Rights Reserved (LICENSE + CREDITS.md from 26.4-fabric)
+
+Both: real Fabric dedicated server built by hand (meta.fabricmc.net blocked), release jar in mods/.
