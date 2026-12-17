@@ -1,0 +1,10 @@
+{
+    "pack": {
+        "description": "Towers of the Wild Modded: towers without waystones",
+        "min_format": [
+            107,
+            1
+        ],
+        "max_format": 107
+    }
+}
