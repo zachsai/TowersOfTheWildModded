@@ -11,7 +11,7 @@
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "MIT",
+	"license": "All Rights Reserved",
 	"icon": "assets/totw_modded/icon.png",
 	"environment": "*",
 	"entrypoints": {
