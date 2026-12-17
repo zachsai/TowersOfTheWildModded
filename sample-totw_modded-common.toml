@@ -1,0 +1,15 @@
+#Should towers keep their waystone at the top?
+#true  = towers keep their waystone (default, same as before).
+#false = the waystone is not placed. It is replaced by replacementBlock.
+#Only affects towers generated after the change. Restart the game or server after editing.
+waystones = true
+#Block placed instead of the waystone when waystones = false.
+#Use a block id such as "minecraft:air", "minecraft:lodestone" or a block from another mod
+#(for example a bonfire or an obelisk).
+#The waystone is two blocks tall:
+#  - a normal one-block block goes in the lower spot and the upper spot becomes air;
+#  - a two-block-tall block (doors, tall flowers, tall grass...) fills both spots,
+#    facing the same way as the waystone did when it can.
+#Waystone data is never copied to the new block.
+#If the id is unknown or not a block, minecraft:air is used and one warning is logged.
+replacementBlock = "minecraft:air"
