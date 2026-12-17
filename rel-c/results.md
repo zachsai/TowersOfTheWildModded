@@ -81,3 +81,30 @@
 - class major version: major version: 69 (count/major over all mod classes: 3 69)
 - net/blay09 / Waystones / Balm content: none
 
+## 26.1-forge
+
+- expected sha: `7ff786d800e21b721f15f0c6b4af401c47c526d3`
+- cloned head: `7ff786d800e21b721f15f0c6b4af401c47c526d3`
+- built sha: `7ff786d800e21b721f15f0c6b4af401c47c526d3`
+- gradle.properties: `minecraft_version=26.1`
+- gradle.properties: `mod_version=1.1.4`
+- java: /opt/jdk-25.0.5.1+2
+- build result: ok
+- jar: `totw_modded-forge-26.1-1.1.4.jar`
+- size: 289136 bytes
+- sha256: `30ab0937bed0ad04b4f260ddbb42c0549fd113fd9119a42f2778521a43d01097`
+- metadata file: META-INF/mods.toml
+- metadata version line: `9:version="${file.jarVersion}"`
+- manifest Implementation-Version: Implementation-Version: 1.1.4
+- class check:
+  - data/totw_modded/tags/block/tower_waystones.json
+  - data/totw_modded/worldgen/processor_list/waystone_swap.json
+  - net/celsiusqc/totw_modded/config/TotwConfig.class
+  - net/celsiusqc/totw_modded/worldgen/WaystoneConfigProcessor.class
+  - TotwConfig.class count=1
+  - WaystoneConfigProcessor.class count=1
+  - tower_waystones.json count=1
+  - waystone_swap.json count=1
+- class major version: major version: 69 (count/major over all mod classes: 3 69)
+- net/blay09 / Waystones / Balm content: none
+
