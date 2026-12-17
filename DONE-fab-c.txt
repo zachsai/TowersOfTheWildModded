@@ -1,0 +1,18 @@
+Tower waystone TOML config for Fabric (no extra dependency): done
+
+1.21-fabric
+  feature branch: feat/waystone-toml-1.21-fabric
+  commit: 0768430a77d1521c01fcba392d905a7184c819c3 (base a6768a70aa49aed2eb4abaf0603800b897f25908)
+  jar: totw_modded-fabric-1.21-1.0.12.jar
+  sha256: 34f4e99828aba7866cd37e61acf3af2ef7fb80e8b1ce8bf95b77e9ec4f586c79
+  results: verify/waystone-toml-1.21-fabric-results
+  cases: A pass, B pass, C pass, D pass, E pass, F pass, G pass (real Waystones 21.1.19, Fabric API 0.102.0+1.21)
+  extra: case G also passes on a Minecraft 1.21.11 server with the same jar
+
+1.20.1-fabric
+  feature branch: feat/waystone-toml-1.20.1-fabric
+  commit: 64ca5871f792ace5724a3dd64932e42c39bfca7a (base d93914fa863706e0d4d9e7a2595b8455c784346c)
+  jar: totw_modded-fabric-1.20.1-1.0.8.jar
+  sha256: f60b72b3b0380c54c48681bbaeaab55625c5f1d34255a939429eefe7a372a3d3
+  results: verify/waystone-toml-1.20.1-fabric-results
+  cases: A pass, B pass, C pass, D pass, E pass, F pass, G pass (real Waystones 14.1.21, Fabric API 0.92.3+1.20.1)
