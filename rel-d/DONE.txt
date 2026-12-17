@@ -1,0 +1,5 @@
+All 4 branches built successfully at the expected commits.
+26.1.2-forge OK
+26.2-forge OK
+26.3-forge OK
+26.4-forge OK
