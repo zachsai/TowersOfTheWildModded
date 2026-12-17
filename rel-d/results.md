@@ -55,3 +55,21 @@ Build: `sh ./gradlew clean build --no-daemon`, JDK 25 (/opt/jdk-25.0.5.1+2). Jar
   - data/totw_modded/worldgen/processor_list/waystone_swap.json
 - class major version: 69 (Java 25), all 3 mod classes
 - Waystones/Balm (net/blay09, balm) entries: 0
+
+## 26.4-forge
+- expected sha: 00dd254a2fcebf357e760eeabc45af2986da5c89
+- built sha: 00dd254a2fcebf357e760eeabc45af2986da5c89 (branch head matched)
+- minecraft_version=26.4, mod_version=1.2.4
+- build result: BUILD SUCCESSFUL (2m 53s), no errors
+- jar: totw_modded-forge-26.4-1.2.4.jar
+- size: 283661 bytes
+- sha256: 7b4f4fe9220210daebf445a52229ef4875592a24976c8d569ad20b4810bd56ec
+- META-INF/mods.toml: version="${file.jarVersion}"
+- MANIFEST.MF: Implementation-Version: 1.2.4
+- class check: all present
+  - net/celsiusqc/totw_modded/config/TotwConfig.class
+  - net/celsiusqc/totw_modded/worldgen/WaystoneConfigProcessor.class
+  - data/totw_modded/tags/block/tower_waystones.json
+  - data/totw_modded/worldgen/processor_list/waystone_swap.json
+- class major version: 69 (Java 25), all 3 mod classes
+- Waystones/Balm (net/blay09, balm) entries: 0
