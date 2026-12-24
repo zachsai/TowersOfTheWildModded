@@ -1,6 +1,7 @@
 package net.celsiusqc.totw_modded;
 
 import net.celsiusqc.totw_modded.config.TotwConfig;
+import net.celsiusqc.totw_modded.worldgen.GroundedJigsawStructure;
 import net.celsiusqc.totw_modded.worldgen.WaystoneConfigProcessor;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -23,6 +24,7 @@ public class TowersOfTheWildModded implements ModInitializer {
 		// Read once here; restart after editing.
 		TotwConfig.load(FabricLoader.getInstance().getConfigDir().resolve(TotwConfig.FILE_NAME));
 		WaystoneConfigProcessor.register();
+		GroundedJigsawStructure.register();
 		// The replacement block is resolved again on first use after each server start,
 		// so a bad id is reported once per start, never once per tower.
 		ServerLifecycleEvents.SERVER_STARTING.register(server -> TotwConfig.clearCache());
