@@ -3,6 +3,27 @@
   "values": [
     {
       "id": "minecraft:end_highlands"
-    }
+    },
+    { "id": "betterend:amber_land", "required": false },
+    { "id": "betterend:blossoming_spires", "required": false },
+    { "id": "betterend:chorus_forest", "required": false },
+    { "id": "betterend:crystal_mountains", "required": false },
+    { "id": "betterend:dragon_graveyards", "required": false },
+    { "id": "betterend:dry_shrubland", "required": false },
+    { "id": "betterend:dust_wastelands", "required": false },
+    { "id": "betterend:foggy_mushroomland", "required": false },
+    { "id": "betterend:glowing_grasslands", "required": false },
+    { "id": "betterend:lantern_woods", "required": false },
+    { "id": "betterend:neon_oasis", "required": false },
+    { "id": "betterend:painted_mountains", "required": false },
+    { "id": "betterend:shadow_forest", "required": false },
+    { "id": "betterend:umbra_valley", "required": false },
+    { "id": "betterend:umbrella_jungle", "required": false },
+    { "id": "nullscape:crystal_peaks", "required": false },
+    { "id": "nullscape:infestation", "required": false },
+    { "id": "nullscape:shadowlands", "required": false },
+    { "id": "enderscape:celestial_grove", "required": false },
+    { "id": "enderscape:magnia_fields", "required": false },
+    { "id": "enderscape:veiled_woodlands", "required": false }
   ]
 }
