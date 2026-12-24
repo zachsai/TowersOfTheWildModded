@@ -1,5 +1,5 @@
 {
-    "type": "minecraft:jigsaw",
+    "type": "totw_modded:grounded_jigsaw",
     "biomes": "#totw_modded:has_structure/end_tower",
     "spawn_overrides": {},
     "start_pool": "totw_modded:end/bottom",
