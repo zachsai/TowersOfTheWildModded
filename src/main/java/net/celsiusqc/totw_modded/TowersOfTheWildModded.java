@@ -1,6 +1,7 @@
 package net.celsiusqc.totw_modded;
 
 import net.celsiusqc.totw_modded.config.TotwConfig;
+import net.celsiusqc.totw_modded.worldgen.GroundedJigsawStructure;
 import net.celsiusqc.totw_modded.worldgen.WaystoneConfigProcessor;
 import net.minecraftforge.event.server.ServerAboutToStartEvent;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
@@ -19,6 +20,7 @@ public final class TowersOfTheWildModded {
     public TowersOfTheWildModded(FMLJavaModLoadingContext context) {
         BusGroup modBusGroup = context.getModBusGroup();
         WaystoneConfigProcessor.PROCESSORS.register(modBusGroup);
+        GroundedJigsawStructure.STRUCTURE_TYPES.register(modBusGroup);
         context.registerConfig(ModConfig.Type.COMMON, TotwConfig.SPEC);
         ModConfigEvent.Reloading.getBus(modBusGroup).addListener(TowersOfTheWildModded::onConfigReloading);
         ServerAboutToStartEvent.BUS.addListener(TowersOfTheWildModded::onServerAboutToStart);
