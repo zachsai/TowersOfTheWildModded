@@ -5,6 +5,7 @@ import org.junit.jupiter.api.Test;
 import java.util.function.IntBinaryOperator;
 import java.util.function.IntPredicate;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -75,5 +76,16 @@ class TowerBaseCheckTest {
     void rejectsBaseBelowForty() {
         assertFalse(TowerBaseCheck.isHighEnough(39));
         assertTrue(TowerBaseCheck.isHighEnough(40));
+    }
+
+    @Test
+    void fillsHoleDugByAnotherStructure() {
+        // BetterEnd, seed cb113end, 239,3656: base at y60, a lake left air at y57-59 and water at y56, end stone from y55.
+        assertEquals(4, TowerBaseCheck.supportDepth(60, y -> y <= 55));
+        // Small gaps stay as they are, and open void is not bridged.
+        assertEquals(0, TowerBaseCheck.supportDepth(60, y -> y <= 56));
+        assertEquals(0, TowerBaseCheck.supportDepth(60, y -> false));
+        assertEquals(16, TowerBaseCheck.supportDepth(60, y -> y <= 43));
+        assertEquals(0, TowerBaseCheck.supportDepth(60, y -> y <= 42));
     }
 }
