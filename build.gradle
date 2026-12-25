@@ -76,6 +76,12 @@ neoForge {
             sourceSet(sourceSets.main)
         }
     }
+
+    // The unit tests run on real Minecraft terrain.
+    unitTest {
+        enable()
+        testedMod = mods."${mod_id}"
+    }
 }
 
 // Sets up a dependency configuration called 'localRuntime'.

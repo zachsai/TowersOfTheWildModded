@@ -1,18 +1,20 @@
 package net.celsiusqc.totw_modded.worldgen;
 
+import com.mojang.datafixers.util.Either;
 import com.mojang.serialization.MapCodec;
 import net.celsiusqc.totw_modded.TowersOfTheWildModded;
-import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.minecraft.world.level.levelgen.structure.Structure;
+import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.minecraft.world.level.levelgen.structure.StructureType;
+import net.minecraft.world.level.levelgen.structure.pieces.StructurePiecesBuilder;
 import net.minecraft.world.level.levelgen.structure.structures.JigsawStructure;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+import java.util.List;
 import java.util.Optional;
-import java.util.function.IntPredicate;
 
 /**
  * A minecraft:jigsaw structure that is skipped when any part of its base has no ground close below it,
@@ -39,26 +41,22 @@ public final class GroundedJigsawStructure extends Structure {
 
     @Override
     public Optional<GenerationStub> findGenerationPoint(GenerationContext context) {
-        return jigsaw.findGenerationPoint(context).filter(stub -> isGrounded(context, stub.position()));
-    }
-
-    /** The stub position is the centre of the start piece, already rotated. The base sits one block below it. */
-    private static boolean isGrounded(GenerationContext context, BlockPos centre) {
-        // An empty column reports the terrain generator's floor, which can be above the dimension's floor (Enderscape).
-        int terrainFloor = Math.max(context.chunkGenerator().getMinY(), context.heightAccessor().getMinY());
-        return TowerBaseCheck.isGrounded(centre.getY() - 1, terrainFloor, new TowerBaseCheck.Terrain() {
-            @Override
-            public int firstFreeHeight(int dx, int dz) {
-                return context.chunkGenerator().getFirstFreeHeight(centre.getX() + dx, centre.getZ() + dz,
-                        Heightmap.Types.WORLD_SURFACE_WG, context.heightAccessor(), context.randomState());
-            }
-
-            @Override
-            public IntPredicate solidColumn(int dx, int dz) {
-                return context.chunkGenerator().getBaseColumn(centre.getX() + dx, centre.getZ() + dz,
-                        context.heightAccessor(), context.randomState())::isSolid;
-            }
-        });
+        Optional<GenerationStub> found = jigsaw.findGenerationPoint(context).filter(context::isValidBiome);
+        if (found.isEmpty()) {
+            return found;
+        }
+        // Build the pieces now, so the check uses the real base. They are handed on, not built twice.
+        StructurePiecesBuilder builder = found.get().getPiecesBuilder();
+        if (builder.isEmpty()) {
+            return Optional.empty();
+        }
+        List<StructurePiece> pieces = builder.build().pieces();
+        BoundingBox base = pieces.getFirst().getBoundingBox();
+        if (!TowerBaseCheck.isHighEnough(base.minY()) || !TowerTerrain.isGrounded(context.chunkGenerator(), context.randomState(),
+                context.heightAccessor(), base, TowerTerrain.beardFor(pieces, terrainAdaptation()))) {
+            return Optional.empty();
+        }
+        return Optional.of(new GenerationStub(found.get().position(), Either.right(builder)));
     }
 
     @Override
