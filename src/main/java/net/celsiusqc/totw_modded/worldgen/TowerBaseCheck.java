@@ -10,6 +10,8 @@ final class TowerBaseCheck {
     static final int MIN_BASE_Y = 40;
     /** Most empty blocks allowed between the tower base and the ground under any cell. */
     static final int MAX_GAP = 3;
+    /** Deepest hole that is filled in under the base. */
+    static final int MAX_SUPPORT_DEPTH = 16;
 
     /** The terrain by x and z offset from the lowest corner of the base. */
     interface Terrain {
@@ -46,6 +48,19 @@ final class TowerBaseCheck {
             }
         }
         return true;
+    }
+
+    /**
+     * How many blocks to fill in directly under one base cell, or 0 if the ground is close enough already.
+     * 0 too when there is no ground within reach: that is open void, not something to bridge.
+     */
+    static int supportDepth(int baseY, IntPredicate solid) {
+        for (int gap = 0; gap <= MAX_SUPPORT_DEPTH; gap++) {
+            if (solid.test(baseY - 1 - gap)) {
+                return gap > MAX_GAP ? gap : 0;
+            }
+        }
+        return 0;
     }
 
     private static boolean hasSolid(IntPredicate solid, int minY, int maxY) {
