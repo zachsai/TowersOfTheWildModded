@@ -13,6 +13,7 @@
 	"license": "All Rights Reserved",
 	"icon": "assets/totw_modded/icon.png",
 	"environment": "*",
+	"accessWidener": "totw_modded.accesswidener",
 	"entrypoints": {
 		"main": [
 			"net.celsiusqc.totw_modded.TowersOfTheWildModded"
