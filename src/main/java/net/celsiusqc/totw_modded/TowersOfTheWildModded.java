@@ -1,6 +1,7 @@
 package net.celsiusqc.totw_modded;
 
 import net.celsiusqc.totw_modded.config.TotwConfig;
+import net.celsiusqc.totw_modded.worldgen.MissingWaystones;
 import net.celsiusqc.totw_modded.worldgen.WaystoneConfigProcessor;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -23,6 +24,10 @@ public class TowersOfTheWildModded implements ModInitializer {
 		ServerLifecycleEvents.SERVER_STARTING.register(server -> {
 			TotwConfig.clearCache();
 			TotwConfig.replacementState();
+			TotwConfig.waystoneChoice();
+			MissingWaystones.load(server.getResourceManager());
 		});
+		ServerLifecycleEvents.END_DATA_PACK_RELOAD.register((server, resources, success) ->
+				MissingWaystones.load(server.getResourceManager()));
 	}
 }

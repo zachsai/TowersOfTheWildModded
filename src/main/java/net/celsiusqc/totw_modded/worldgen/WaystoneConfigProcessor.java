@@ -6,7 +6,7 @@ import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.enums.DoubleBlockHalf;
-import net.minecraft.state.property.DirectionProperty;
+import net.minecraft.state.property.BooleanProperty;
 import net.minecraft.state.property.Properties;
 import net.minecraft.state.property.Property;
 import net.minecraft.structure.StructurePlacementData;
@@ -24,8 +24,8 @@ import net.minecraft.world.WorldView;
 import org.jetbrains.annotations.Nullable;
 
 /**
- * Removes or replaces tower waystones according to totw_modded-common.toml.
- * Does nothing while waystones = true.
+ * Applies totw_modded-common.toml to tower waystones.
+ * Keeps, swaps or replaces them depending on the config and on which waystone mods are installed.
  */
 public class WaystoneConfigProcessor extends StructureProcessor {
     public static final String MOD_ID = "totw_modded";
@@ -54,22 +54,40 @@ public class WaystoneConfigProcessor extends StructureProcessor {
             return null;
         }
         BlockState waystone = currentBlockInfo.state;
-        if (!waystone.isIn(TOWER_WAYSTONES) || TotwConfig.keepWaystones()) {
+        TotwConfig.WaystoneChoice choice = TotwConfig.waystoneChoice();
+        if (choice == TotwConfig.WaystoneChoice.KEEP) {
             return currentBlockInfo;
         }
+        boolean upperHalf;
+        Direction facing;
+        if (waystone.isIn(TOWER_WAYSTONES)) {
+            upperHalf = isUpperHalf(waystone);
+            facing = facingOf(waystone);
+        } else {
+            // Without the Waystones mod the game has already turned its blocks into air.
+            MissingWaystones.Half missing = MissingWaystones.find(originalBlockInfo);
+            if (missing == null) {
+                return currentBlockInfo;
+            }
+            upperHalf = missing.upper();
+            facing = missing.facing();
+        }
 
-        BlockState replacement = TotwConfig.replacementState();
-        boolean upperHalf = isUpperHalf(waystone);
+        BlockState replacement = choice == TotwConfig.WaystoneChoice.FWAYSTONES
+                ? markGenerated(TotwConfig.fwaystonesState()) : TotwConfig.replacementState();
         BlockState result;
         if (replacement.contains(Properties.DOUBLE_BLOCK_HALF)) {
             // Two-tall replacement: lower half where the waystone's lower half was, upper where the upper was.
-            result = copyFacing(waystone, replacement)
+            result = withFacing(replacement, facing)
                     .with(Properties.DOUBLE_BLOCK_HALF, upperHalf ? DoubleBlockHalf.UPPER : DoubleBlockHalf.LOWER);
         } else if (upperHalf) {
             // One-block replacement: only the lower spot gets it, so it is never stacked twice.
             result = Blocks.AIR.getDefaultState();
         } else {
-            result = copyFacing(waystone, replacement);
+            result = withFacing(replacement, facing);
+        }
+        if (choice == TotwConfig.WaystoneChoice.FWAYSTONES) {
+            result = turnWithTower(result, facing, data);
         }
         // Null NBT: the waystone's block entity data is dropped.
         return new StructureTemplate.StructureBlockInfo(currentBlockInfo.pos, result, null);
@@ -88,17 +106,44 @@ public class WaystoneConfigProcessor extends StructureProcessor {
         return property.name(state.get(property));
     }
 
-    /** Copies the waystone's facing onto the replacement when the replacement can face that way. */
-    private static BlockState copyFacing(BlockState from, BlockState to) {
-        Property<?> fromFacing = from.getBlock().getStateManager().getProperty("facing");
-        Property<?> toFacing = to.getBlock().getStateManager().getProperty("facing");
-        if (fromFacing instanceof DirectionProperty fromDir && toFacing instanceof DirectionProperty toDir) {
-            Direction direction = from.get(fromDir);
-            if (toDir.getValues().contains(direction)) {
-                return to.with(toDir, direction);
+    /** Marks a Wraith Waystones block as world-generated, like that mod's own structures do. */
+    private static BlockState markGenerated(BlockState state) {
+        return state.getBlock().getStateManager().getProperty("generated") instanceof BooleanProperty generated
+                ? state.with(generated, true) : state;
+    }
+
+    /** The direction the waystone faces, or null when it has none. */
+    @SuppressWarnings("unchecked")
+    private static Direction facingOf(BlockState state) {
+        Property<?> facing = state.getBlock().getStateManager().getProperty("facing");
+        return facing != null && facing.getType() == Direction.class ? state.get((Property<Direction>) facing) : null;
+    }
+
+    /** Turns the replacement to the waystone's facing when the replacement can face that way. */
+    @SuppressWarnings("unchecked")
+    private static BlockState withFacing(BlockState to, Direction direction) {
+        Property<?> facing = to.getBlock().getStateManager().getProperty("facing");
+        if (direction != null && facing != null && facing.getType() == Direction.class) {
+            try {
+                return to.with((Property<Direction>) facing, direction);
+            } catch (IllegalArgumentException e) {
+                return to; // the replacement cannot face that way (e.g. horizontal-only)
             }
         }
         return to;
+    }
+
+    /**
+     * The game turns placed blocks with the tower, but Wraith Waystones' block ignores that.
+     * When it does, set the final direction here instead.
+     */
+    private static BlockState turnWithTower(BlockState state, Direction facing, StructurePlacementData data) {
+        if (facing == null) {
+            return state;
+        }
+        Direction wanted = data.getRotation().rotate(data.getMirror().apply(facing));
+        BlockState placed = state.mirror(data.getMirror()).rotate(data.getRotation());
+        return placed == state ? withFacing(state, wanted) : state;
     }
 
     @Override
