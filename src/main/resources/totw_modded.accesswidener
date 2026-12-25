@@ -1,0 +1,4 @@
+accessWidener	v2	official
+
+# Lets the End tower check run the same terrain step the generator uses.
+accessible	method	net/minecraft/world/level/levelgen/NoiseBasedChunkGenerator	createNoiseChunk	(Lnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/levelgen/densityfunction/DensityVolume;Lnet/minecraft/util/context/ContextMap;)Lnet/minecraft/world/level/levelgen/NoiseChunk;

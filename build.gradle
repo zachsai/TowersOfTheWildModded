@@ -18,6 +18,8 @@ repositories {
 }
 
 loom {
+	accessWidenerPath = file("src/main/resources/totw_modded.accesswidener")
+
 	mods {
 		"totw_modded" {
 			sourceSet sourceSets.main
