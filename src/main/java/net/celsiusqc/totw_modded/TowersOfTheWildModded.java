@@ -1,6 +1,7 @@
 package net.celsiusqc.totw_modded;
 
 import net.celsiusqc.totw_modded.config.TotwConfig;
+import net.celsiusqc.totw_modded.worldgen.GroundedJigsawStructure;
 import net.celsiusqc.totw_modded.worldgen.WaystoneConfigProcessor;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
@@ -19,6 +20,7 @@ public final class TowersOfTheWildModded {
 
     public TowersOfTheWildModded(IEventBus modBus, ModContainer modContainer) {
         WaystoneConfigProcessor.PROCESSORS.register(modBus);
+        GroundedJigsawStructure.STRUCTURE_TYPES.register(modBus);
         // NeoForge 26.3 renamed the COMMON config type to LOCAL (same behaviour: loaded from the
         // config folder at startup, not synced). Keep the file name totw_modded-common.toml.
         modContainer.registerConfig(ModConfig.Type.LOCAL, TotwConfig.SPEC, MODID + "-common.toml");
