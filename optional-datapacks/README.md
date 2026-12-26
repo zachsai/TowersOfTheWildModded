@@ -8,6 +8,8 @@ Towers generate without a waystone at the top. Everything else in the tower stay
 
 Use it if you do not have the Waystones mod, or if you do have it but do not want waystones in the towers.
 
+If you use Wraith Waystones (`fwaystones`), you do not need this: towers use its waystone when it is the only waystone mod installed. With both mods, pick one with `preferredWaystoneMod` in `config/totw_modded-common.toml`. This datapack still removes the waystone in either case.
+
 ### How to install
 
 - New world: on the world creation screen, open More, then Data Packs, and drop the zip in.
