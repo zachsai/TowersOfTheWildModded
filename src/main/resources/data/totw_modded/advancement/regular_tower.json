@@ -21,7 +21,7 @@
             "conditions": {
                 "player": {
                     "location": {
-                        "structure": "totw_modded:regular"
+                        "structures": "totw_modded:regular"
                     }
                 }
             }
