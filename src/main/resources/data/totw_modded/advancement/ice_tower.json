@@ -21,7 +21,7 @@
             "conditions": {
                 "player": {
                     "location": {
-                        "structure": "totw_modded:ice"
+                        "structures": "totw_modded:ice"
                     }
                 }
             }
