@@ -21,7 +21,7 @@
             "conditions": {
                 "player": {
                     "location": {
-                        "structure": "totw_modded:jungle"
+                        "structures": "totw_modded:jungle"
                     }
                 }
             }
