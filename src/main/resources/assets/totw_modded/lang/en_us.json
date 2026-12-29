@@ -1,0 +1,6 @@
+{
+    "totw_modded.configuration.waystones": "Keep waystones at the top of towers",
+    "totw_modded.configuration.waystones.tooltip": "If off, the waystone is replaced by the replacement block. Affects only newly generated towers.",
+    "totw_modded.configuration.replacementBlock": "Replacement block",
+    "totw_modded.configuration.replacementBlock.tooltip": "Block id used when waystones are off, such as minecraft:air or minecraft:lodestone. Unknown ids become air."
+}

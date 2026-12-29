@@ -22,6 +22,10 @@ Variants:
 # <img alt="Variants" src="https://i.imgur.com/0Kns0gM.png">
 # <img alt="Variants" src="https://i.imgur.com/q7tx9IE.png">
 
+## Config
+
+Open **Mods > Towers of the Wild Modded > Config** to keep or replace tower waystones. Changes affect only newly generated towers.
+
 ## Credits
 
 See [CREDITS.md](CREDITS.md) for third-party credits and license notices.
