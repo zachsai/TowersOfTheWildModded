@@ -6,8 +6,9 @@ pluginManagement {
             url 'https://maven.minecraftforge.net/'
         }
         maven {
-            name 'ParchmentMC'
-            url 'https://maven.parchmentmc.org'
+            name 'NeoForgeParchment'
+            url 'https://maven.neoforged.net/releases'
+            content { includeGroupByRegex 'org\\.parchmentmc($|\\..*)' }
         }
     }
     resolutionStrategy {

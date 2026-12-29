@@ -134,6 +134,13 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 repositories {
     // Put repositories for dependencies here
+    // Remove any Parchment repository that a plugin added; use the NeoForged mirror instead.
+    def librarianRepo = findByName('ParchmentMC')
+    if (librarianRepo != null) {
+        remove(librarianRepo)
+    }
+    exclusiveContent { forRepository { maven { url 'https://maven.neoforged.net/releases' } }; filter { includeGroupByRegex 'org\\.parchmentmc($|\\..*)' } }
+
     // ForgeGradle automatically adds the Forge maven and Maven Central for you
     // CurseMaven only serves CurseForge mods, under the group curse.maven.
     maven {
