@@ -1,5 +1,5 @@
 plugins {
-	id 'fabric-loom' version '1.5-SNAPSHOT'
+	id 'fabric-loom' version '1.5.8'
 	id 'maven-publish'
 }
 
@@ -18,21 +18,49 @@ base {
 	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
 	// for more information about repositories.
 	repositories {
-		maven { url "https://www.cursemaven.com" }
+		// CurseMaven only serves CurseForge mods, under the group curse.maven.
+		maven {
+			url "https://www.cursemaven.com"
+			content { includeGroup "curse.maven" }
+		}
 
 		maven {
 			name "Modding Legacy Maven"
 			url "https://maven.moddinglegacy.com/maven"
+			content {
+				includeGroup "com.crypticmushroom"
+				includeGroup "com.jupitersoft"
+				includeGroup "com.legacy"
+				includeGroup "com.sammy"
+				includeGroup "me.jonathing"
+				includeGroup "name.remal"
+				includeGroup "net.orcinus"
+				includeGroup "org.moddingx"
+				includeGroup "portb.gradle"
+			}
 		}
 
 		maven {
 			// Location of the maven that hosts Terrarium and Team Resourceful's files.
 			name = "Team Resourceful Maven"
 			url = "https://maven.resourcefulbees.com/repository/maven-public/"
+			content {
+				includeGroup "com.telepathicgrunt"
+				includeGroupByRegex 'com\\.teamresourceful($|\\..*)'
+				includeGroupByRegex 'com\\.resourcefulbees($|\\..*)'
+				includeGroupByRegex 'earth\\.terrarium($|\\..*)'
+				includeGroupByRegex 'tech\\.thatgravyboat($|\\..*)'
+				includeGroupByRegex 'me\\.owdding($|\\..*)'
+				includeGroupByRegex 'me\\.codexadrian($|\\..*)'
+			}
 		}
 
 		maven {
 			url "https://nexus.resourcefulbees.com/repository/telepathicgrunt/"
+			content {
+				includeGroupByRegex 'com\\.telepathicgrunt($|\\..*)'
+				includeGroupByRegex 'telepathicgrunt\\..*'
+			}
 		}
 	}
 
