@@ -1,0 +1,13 @@
+{
+  "totw_modded.configuration.title": "Towers of the Wild Modded Config",
+  "totw_modded.configuration.waystones": "Keep waystones at the top of towers",
+  "totw_modded.configuration.waystones.tooltip": "If off, the waystone is replaced by the replacement block. Affects only newly generated towers.",
+  "totw_modded.configuration.replacementBlock": "Replacement block",
+  "totw_modded.configuration.replacementBlock.tooltip": "Block id used when waystones are off, such as minecraft:air or minecraft:lodestone. Unknown ids become air.",
+  "totw_modded.configuration.note": "Changes affect newly generated towers after restarting the game or reloading the world.",
+  "totw_modded.configuration.cancel": "Cancel",
+  "totw_modded.configuration.error.empty": "Enter a block id, such as minecraft:air.",
+  "totw_modded.configuration.error.invalid": "Not a valid block id. Use a form like minecraft:lodestone.",
+  "totw_modded.configuration.error.not_loaded": "The config is not loaded, so it cannot be edited right now.",
+  "totw_modded.configuration.warning.unknown": "No block with this id was found. Air will be used instead."
+}

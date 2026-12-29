@@ -9,6 +9,11 @@ Towers of the Wild for modern Minecraft, with datapack-driven tower generation a
 
 - CurseForge: https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-modded
 
+## Config
+
+Open **Mods > Towers of the Wild Modded > Config** to keep or replace tower waystones. Settings are saved in
+`config/totw_modded-common.toml` and affect newly generated towers after restarting the game or reloading the world.
+
 ## Issues
 
 Report bugs at https://github.com/zachsai/TowersOfTheWildModded/issues

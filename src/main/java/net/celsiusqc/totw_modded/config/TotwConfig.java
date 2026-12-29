@@ -61,14 +61,26 @@ public final class TotwConfig {
         }
     }
 
+    /** The replacementBlock text as configured, not checked. Defaults to air if the config is not loaded. */
+    public static String replacementBlock() {
+        try {
+            return SPEC.isLoaded() ? REPLACEMENT_BLOCK.get() : DEFAULT_REPLACEMENT;
+        } catch (RuntimeException e) {
+            return DEFAULT_REPLACEMENT;
+        }
+    }
+
+    /** Writes both settings to the config file. The config must be loaded. */
+    public static void save(boolean waystones, String replacementBlock) {
+        WAYSTONES.set(waystones);
+        REPLACEMENT_BLOCK.set(replacementBlock);
+        SPEC.save();
+        clearCache();
+    }
+
     /** The block that replaces the waystone. Never null; falls back to air. */
     public static BlockState replacementState() {
-        String id;
-        try {
-            id = SPEC.isLoaded() ? REPLACEMENT_BLOCK.get() : DEFAULT_REPLACEMENT;
-        } catch (RuntimeException e) {
-            id = DEFAULT_REPLACEMENT;
-        }
+        String id = replacementBlock();
         BlockState state = cachedReplacement;
         if (state != null && id.equals(cachedReplacementId)) {
             return state;
